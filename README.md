@@ -19,59 +19,101 @@
 <p align="center">
   <img src="docs/images/hero.png" alt="Overcut's widgets over a race at Spa: standings, relative, delta, shift lights, track map, fuel, tyres, inputs and more">
 </p>
+<p align="center"><sub>Drawn by the app itself from its built-in demo race. No iRacing footage is used on this page.</sub></p>
 
-- **18 widgets, all free.** No paid tier, no account, no ads.
-- **Light.** A native Windows app, about half a percent of your CPU with every widget on.
-- **Read-only.** It only reads iRacing's telemetry and never writes to the sim.
+I built Overcut because no app had everything I wanted, the good widgets were often behind a
+subscription, and running two or three overlays at once cost frames. So it's one app, and all
+of it is free.
+
+- **18 widgets, nothing locked.** No paid tier, no account, no ads, no trial.
+- **Light.** A native Windows app, not a web page in a wrapper. Under 1% of your CPU with every widget on.
+- **Read-only.** It only reads iRacing's telemetry and never writes to the sim, your files or your hardware.
 
 ---
 
-## Widgets
+## The widgets
+
+Every widget can be moved, resized, scaled from 65% to 200%, and given its own opacity and
+show/hide rules.
+
+### Relative
+<img src="docs/images/widgets/relative.png" width="420" alt="Relative widget">
+
+The cars around you with the real gap to each. Lapped cars in amber, cars lapping you in blue.
+- Pick your columns and drag them into order: position, number, driver, gap, iRating,
+  licence, last and best lap, places gained, tyres, pit stops, car maker, country flag.
+- PIT and OUT badges, and a countdown for your own tow.
+- Friends and teammates tinted; header and footer bars for SoF, laps left, incidents and more.
+
+### Standings
+<img src="docs/images/widgets/standings.png" width="620" alt="Standings widget with GT3 and GT4 classes">
+
+The whole field, class by class, with your class first.
+- Pin the top 1 to 10, keep yourself in view, and still see each other class's leaders.
+- Official order or live order, and different columns for race, qualifying and practice.
+- Too narrow? The least important columns step aside instead of being cut off.
+
+### Spotter
+<img src="docs/images/options-spotter.png" width="720" alt="Five spotter indicator styles: pill, bar, chevrons, bracket and glow">
+
+Lights up on the side where a car is alongside, from the same signal as iRacing's own spotter.
+Amber for one car, red for two-wide. Five styles, with the size, position, colours and fade up to you.
+
+### Fuel
+<img src="docs/images/widgets/fuel.png" width="460" alt="Fuel widget with lap history, make-it-last targets and stint plan">
+
+A planner, not just "laps left": use per lap from green laps, what you need to finish, what to
+save to make it one more lap, and which lap to pit on and how much to add.
+
+### Track map
+<img src="docs/images/options-trackmap.png" width="720" alt="Track map in Circuit, Minimap and Lap bar modes">
+
+The whole circuit, a minimap that follows you, or a lap bar. Corner numbers and the pit lane.
+About 400 layouts are built in, so the map is there from the first second; record a few laps
+(Alt+L in the car) and Overcut builds an exact map from your own telemetry.
+
+### Delta, inputs and shift lights
 
 | | |
 |---|---|
-| <img src="docs/images/widgets/relative.png" width="380" alt="Relative"> | **Relative**: the cars around you, real gaps, lapped and lapping cars coloured. |
-| <img src="docs/images/widgets/standings.png" width="380" alt="Standings"> | **Standings**: the whole field by class, with leaders pinned and you always in view. |
-| <img src="docs/images/widgets/fuel.png" width="380" alt="Fuel"> | **Fuel**: use per lap, what you need to finish, and when to pit. |
-| <img src="docs/images/widgets/delta.png" width="380" alt="Delta"> | **Delta**: live delta to your best lap, with sectors and gaps. |
-| <img src="docs/images/widgets/inputs.png" width="380" alt="Inputs"> | **Inputs**: pedal trace, gear, speed, FFB and steering. |
-| <img src="docs/images/widgets/laptiming.png" width="380" alt="Lap timing"> | **Lap timing** and **lap log**: current, last and best laps, sector splits. |
-| <img src="docs/images/widgets/tires.png" width="380" alt="Tyres"> | **Tyres**: temperatures, pressures and wear. |
-| <img src="docs/images/widgets/pit.png" width="380" alt="Pit helper"> | **Pit helper**: speed limit and pit service as you come in. |
-| <img src="docs/images/widgets/session.png" width="380" alt="Session"> | **Session**, **flags**, **weather**, **traffic**, **dash** and **G-force**. |
+| <img src="docs/images/widgets/delta.png" width="380" alt="Delta"> | **Delta**: live delta to your best, optimal or session-best lap, with sectors and gaps ahead and behind. |
+| <img src="docs/images/widgets/inputs.png" width="380" alt="Inputs"> | **Inputs**: pedal trace, gear, speed, an FFB meter to catch clipping, and steering. |
+| <img src="docs/images/options-shiftlights.png" width="380" alt="Shift lights"> | **Shift lights**: the car's own shift points or yours, in the shape and colours you like. |
 
-**Track map**: whole circuit, minimap or lap bar. Works from the first lap.
+### Everything else
 
-<img src="docs/images/options-trackmap.png" width="720" alt="Track map in Circuit, Minimap and Lap bar modes">
-
-**Spotter**: lights up when a car is alongside. Five styles.
-
-<img src="docs/images/options-spotter.png" width="720" alt="Five spotter indicator styles: pill, bar, chevrons, bracket and glow">
-
-**Shift lights**: the car's own shift points, in the style you like.
-
-<img src="docs/images/options-shiftlights.png" width="640" alt="Shift lights: round, square and bar styles">
+| | |
+|---|---|
+| <img src="docs/images/widgets/laptiming.png" width="320" alt="Lap timing"> | **Lap timing** and **lap log**: current, last and best laps, sector splits, every lap of the session. |
+| <img src="docs/images/widgets/tires.png" width="320" alt="Tyres"> | **Tyres**: temperatures, pressures and wear per corner. |
+| <img src="docs/images/widgets/pit.png" width="320" alt="Pit helper"> | **Pit helper**: the speed limit and your pit service as you come in. |
+| <img src="docs/images/widgets/traffic.png" width="320" alt="Traffic"> | **Traffic**: a faster class closing from behind, or a slower one you're about to catch. |
+| <img src="docs/images/widgets/session.png" width="320" alt="Session"> | **Session**, **flags**, **weather**, **dash** and **G-force**. |
 
 ---
 
 ## Make it yours
 
-**15 themes**, each with its own colours, fonts and panel style.
+**15 themes**, each with its own colours, fonts and panel style, and all of it adjustable.
+League themes add your league's colours and logo to the Relative and Standings.
 
 <img src="docs/images/themes.png" alt="The same relative in all 15 theme presets">
 
-**Pick your columns**, and drag them into order.
+**Pick your columns**, from four to fourteen.
 
 <img src="docs/images/options-tables.png" alt="The relative with four default columns, and with more added">
 
-**Simple to set up.** Every widget is a tile; click it to change it, with a live preview.
+**Simple to set up.** Every widget is a tile with an on/off switch; click it for its own page
+with a live preview.
 
 <img src="docs/images/app-widgets.png" alt="The Overcut app: widgets as tiles with on/off switches">
 
-- Drag widgets on screen (**Ctrl+Shift+E**) or on the layout page.
-- Layouts per car, and profiles that switch by series or session.
-- Show only in the car, hide in replays, hotkeys for everything.
-- A demo race, so you can set it all up with iRacing closed.
+- **Move things your way:** drag widgets on screen (Ctrl+Shift+E), or on the Layout page with snapping.
+- **Layouts that follow you:** one layout for everything, plus layouts per car, and profiles that switch by series, league or session.
+- **Show only when you want:** only in the car, hide in the garage and replays, or always.
+- **Hotkeys** for edit mode, hiding everything, and any single widget.
+- **Share** a layout or theme, or back up everything in one file.
+- **Demo mode**, so you can set it all up with iRacing closed.
 
 ---
 
@@ -79,19 +121,47 @@
 
 <img src="docs/images/cpu.png" alt="CPU use with no widgets, a typical set and all 18">
 
-Measured on a Ryzen 7 9800X3D with the app's demo race, as a share of the whole CPU (like
-Task Manager). Your PC will differ; the app's **Performance** page shows its own live use.
+**Under 1% of your CPU with every widget on.** In my tests it measured about half that; the
+1% leaves room for slower PCs and busier races.
+
+How it's measured: a Ryzen 7 9800X3D, the app's own demo race supplying the data, a 20-second
+warm-up and then a 60-second average, shown as a share of the whole processor the way Task
+Manager shows it. Runs vary by about ±0.15%. Overcut redraws a widget only when something it
+shows has changed, and slow-moving widgets like fuel and tyres at most 5 times a second. Your
+PC will differ: the app's **Performance** page shows its own live CPU and memory use.
 
 ---
 
 ## Install
 
-1. **[Download the latest release](https://github.com/itstimwilson/overcut-releases/releases/latest)**.
-2. Run it. If Windows warns you, click **More info → Run anyway** (not code-signed yet).
-3. Click **Install**. No admin rights needed.
+1. **[Download the latest release](https://github.com/itstimwilson/overcut-releases/releases/latest)**: `Overcut-x.y.z.exe`, or the `.zip`.
+2. Run it. If Windows shows *"Windows protected your PC"*, click **More info → Run anyway**.
+   Releases are not code-signed yet.
+3. Click **Install**. It installs for your Windows account only, no admin rights needed.
 
-Run iRacing in **borderless or windowed** mode so the overlays can show on top. Updates are
-offered in the app, never forced. Settings live in `%APPDATA%\Overcut`.
+**Run iRacing in borderless or windowed mode.** Overlays can't show over exclusive fullscreen.
+
+**Updates** are offered in the app with an **Update now** button. Nothing downloads until you
+press it, and you're never interrupted on track. Your settings live in `%APPDATA%\Overcut`,
+so updates never touch them.
+
+**Coming from iRacing Overlay?** Same app, renamed in 0.9. Your settings and layouts carry over.
+
+**Uninstall** from Windows Settings → Apps → Installed apps → Overcut.
+
+---
+
+## Privacy
+
+Overcut talks to the internet for two things, and you can turn off both on the **About & updates** page:
+
+- **The update check**, when the app starts.
+- **An anonymous usage count**, on by default. While Overcut runs, it downloads a tiny file
+  from its own GitHub releases every 10 minutes (a different one while you're on track), plus
+  one a day, week and month, and once on install. GitHub counts the downloads, which tells me
+  how many people use it and how many are racing right now. Nothing else is sent: no ID, no
+  name, nothing about your sessions. Like any download, GitHub sees your IP address; I only
+  ever see the totals.
 
 ---
 
@@ -99,14 +169,27 @@ offered in the app, never forced. Settings live in `%APPDATA%\Overcut`.
 
 **Is it really free?** Yes. No paid version, no account, no ads.
 
-**VR?** Not yet. It draws on your desktop monitor.
+**Does it work in VR?** Not yet. Overcut draws on your desktop monitor.
 
-**Bug or idea?** [Open an issue](https://github.com/itstimwilson/overcut-releases/issues).
-The log in `%APPDATA%\Overcut\logs` helps.
+**Will it get me in trouble with iRacing?** No. It only reads the telemetry iRacing publishes
+for apps like this, and never sends anything to the sim.
+
+**My track map looks a bit off.** Drive one clean lap: Overcut checks the built-in map against
+your line and switches to yours if they disagree. For an exact map, record a few laps with Alt+L.
+
+**Why can't I see other cars?** There are none in a solo Test Drive. Join a practice or race session.
+
+**Bug or idea?** [Open an issue](https://github.com/itstimwilson/overcut-releases/issues). The
+log in `%APPDATA%\Overcut\logs` helps a lot.
 
 ---
 
-<sub>Track map pack from [SIMRacingApps](https://github.com/SIMRacingApps/SIMRacingAppsServer)
-(Apache 2.0). Flags from [Flagpedia](https://flagpedia.net). Session parsing by
-[YamlDotNet](https://github.com/aaubry/YamlDotNet) (MIT). Full notices ship with every download.
-Overcut is not made by, endorsed by or affiliated with iRacing.com Motorsport Simulations.</sub>
+## Credits
+
+- Track map pack: [SIMRacingApps](https://github.com/SIMRacingApps/SIMRacingAppsServer) by Jeffrey Gilliam (Apache License 2.0).
+- Country flags: [Flagpedia](https://flagpedia.net) (public domain).
+- [YamlDotNet](https://github.com/aaubry/YamlDotNet) (MIT) reads iRacing's session info.
+- Full notices are in `THIRD-PARTY-NOTICES.txt`, in every download.
+
+<sub>Overcut is an independent project. It is not made by, endorsed by or affiliated with
+iRacing.com Motorsport Simulations. iRacing is a trademark of its owner.</sub>
