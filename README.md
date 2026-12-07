@@ -92,12 +92,23 @@ About 400 layouts are built in, so the map is there from the first second; recor
 
 ---
 
+## Pit Board
+
+<img src="docs/images/pit-board.png" alt="The Pit Board: standings, lap log, fuel, tyres, lap timing and weather filling a second screen in the light Pit Board theme">
+
+A second screen of widgets: a monitor beside the rig, a tablet stand, or a window to stream.
+Pick a ready-made board or lay out your own, in any theme. Each widget can sit on the board
+only, or over the game too. *New, arriving in the next update.*
+
+---
+
 ## Make it yours
 
-**15 themes**, each with its own colours, fonts and panel style, and all of it adjustable.
+**17 themes**, each with its own colours, fonts and panel style, and all of it adjustable.
+Any widget can wear a different theme from the rest.
 League themes add your league's colours and logo to the Relative and Standings.
 
-<img src="docs/images/themes.png" alt="The same relative in all 15 theme presets">
+<img src="docs/images/themes.png" alt="The same relative in all 17 theme presets">
 
 **Pick your columns**, from four to fourteen.
 
