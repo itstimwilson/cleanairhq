@@ -185,22 +185,35 @@ speed you choose.
 
 ## Make it yours
 
-### 12 themes, then make them your own
-<img src="docs/images/themes.png" alt="The same relative in all 12 theme presets">
+### 15 themes, then make them your own
+<img src="docs/images/themes.png" alt="The same relative in all 15 theme presets">
 
-Classic, Dark Glass, Carbon Minimal, High Contrast, Broadcast, Stealth, Spotlight, Neon,
-Digital HUD, **Colour-blind safe** (Okabe-Ito colours and shape marks), **Night** (dim and
-warm for a dark room) and **VR Legible**. From any preset you can change the accent colour,
-corner radius, font scale, panel opacity and label style.
+**Overcut** (the default), **Apex**, **Pit Wall**, **Ice**, Classic, Dark Glass, Carbon
+Minimal, High Contrast, Broadcast, Stealth, Spotlight, Neon, Digital HUD, **Colour-blind
+safe** (Okabe-Ito colours and shape marks), **Night** (dim and warm for a dark room) and
+**VR Legible**. From any preset you can choose glass or flat panels, lines, zebra or plain
+rows, and how your own row stands out, then change the accent colour, corner radius, font
+scale, panel opacity and label style. A short flash when a car gains or loses a place, and a
+small pop for a new lap time or flag; nothing moves the rest of the time, and you can switch
+it off.
 
 ### Columns: four or fourteen
 <img src="docs/images/options-tables.png" alt="The relative with four default columns, and with flags, car maker, licence, iRating and last lap added">
+
+### An app that's easy to find your way around
+<img src="docs/images/app-widgets.png" alt="The Overcut app: a sidebar of pages and the widgets as tiles grouped by Race, Timing, Awareness and Car, each with an on/off switch">
+
+Every widget is a tile with an on/off switch, grouped by what it's for. Click one to open its
+own page: display, content, when it shows, and where it sits, each in its own card, with the
+widget drawn live beside them.
+
+<img src="docs/images/app-widget-page.png" alt="The Relative widget's page: display and content settings with a live preview of the widget">
 
 ### Set it up once, and it follows you
 - **Layout page**: your whole screen in miniature, with every widget drawn live. Drag to
   move, drag a corner to resize, and snap to screen and widget edges. Or press
   **Ctrl+Shift+E** to drag the real widgets on your desktop.
-- **Live preview**: change an option and see the widget at full size as you change it.
+- **Live preview**: change an option and see the widget change with it, right beside the setting.
 - **One universal layout, plus car layouts**: give a car its own layout and it comes up
   whenever you drive that car.
 - **Automatic profiles**: pick a saved profile by session type, category (sports car,
