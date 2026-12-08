@@ -50,7 +50,9 @@ Questions, setups to share, or an idea for the next widget? **[Join the Clean Ai
 
 ## What's new
 
-In 0.18, a **Preview widgets** switch in the sidebar puts every widget you've switched on up on
+In 0.19 you **edit your layout right where it shows**: every widget gets a label with A− / A+ for
+text size and ✕ to hide it, drags snap to the other widgets and the screen, an edit bar has Undo,
+your profiles and a widgets drawer, and the Pit Wall is arranged on the Pit Wall itself. In 0.18, a **Preview widgets** switch in the sidebar puts every widget you've switched on up on
 screen at once, in or out of a race, so you can see your setup without driving out. In 0.17,
 **Overcut became Clean Air**: same app, new name and icon, with your settings and layouts carried
 over. 0.16 added the Pit Wall and the Live Feed. What changed in every release is on the [releases page](https://github.com/itstimwilson/cleanairhq/releases).
