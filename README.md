@@ -104,7 +104,8 @@ Make any widget bigger and the rest flow around it. *New in 0.15.*
 **Game view** puts the live iRacing picture in a board tile, captured the way OBS's window
 capture does, so one screen shows the race and your data together. It's off until you turn it
 on, because it costs more than the other widgets: 30 frames a second by default, up to 120 if
-your PC has room. iRacing needs to run in a window or borderless. *New in 0.14.1.*
+your PC has room. It keeps your screen's shape, and you can crop it to any shape. iRacing needs
+to run in a window or borderless. *Updated in 0.15.1.*
 
 ---
 
