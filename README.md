@@ -220,6 +220,8 @@ your line and switches to yours if they disagree. For an exact map, record a few
 
 **Why can't I see other cars?** There are none in a solo Test Drive. Join a practice or race session.
 
+**What's coming next?** See the [roadmap](ROADMAP.md).
+
 **Bug or idea?** [Open an issue](https://github.com/itstimwilson/overcut-releases/issues). The
 log in `%APPDATA%\Overcut\logs` helps a lot.
 
