@@ -14,6 +14,8 @@
   <img src="https://img.shields.io/badge/Windows%2010%20%2F%2011-64--bit-2b2f36?style=for-the-badge" alt="Windows 10 / 11, 64-bit">
   &nbsp;
   <img src="https://img.shields.io/badge/price-free-2b2f36?style=for-the-badge" alt="Free">
+  &nbsp;
+  <a href="https://ko-fi.com/twilson"><img src="https://img.shields.io/badge/support-Ko--fi-ff5e6c?style=for-the-badge&logo=kofi&logoColor=white" alt="Support Clean Air on Ko-fi"></a>
 </p>
 
 <p align="center">
@@ -27,6 +29,10 @@ of it is free.
 - **18 widgets, nothing locked.** No paid tier, no account, no ads, no trial.
 - **Light.** A native Windows app, not a web page in a wrapper. Under 1% of your CPU with every widget on.
 - **Read-only.** It only reads iRacing's telemetry and never writes to the sim, your files or your hardware.
+
+Clean Air stays free forever because of the people who chip in. If it helps your racing,
+**[support Clean Air on Ko-fi](https://ko-fi.com/twilson)**: it keeps the app free and lets me
+keep adding new things.
 
 **Quick start:** [download the latest release](https://github.com/itstimwilson/cleanairhq/releases/latest),
 run it, and set iRacing to **borderless or windowed**: overlays can't show over exclusive
@@ -212,7 +218,9 @@ Clean Air talks to the internet for two things, and you can turn off both on the
 
 ## FAQ
 
-**Is it really free?** Yes. No paid version, no account, no ads.
+**Is it really free?** Yes, and it will stay that way. No paid version, no account, no ads.
+Support on [Ko-fi](https://ko-fi.com/twilson) is what keeps it free and pays for the time that
+goes into new widgets and features.
 
 **Does it work in VR?** Not yet. Clean Air draws on your desktop monitor. The Pit Wall and
 Live Feed are for a screen beside the rig, not the headset.
@@ -244,6 +252,21 @@ your line and switches to yours if they disagree. For an exact map, record a few
 
 **Bug or idea?** [Open an issue](https://github.com/itstimwilson/cleanairhq/issues). The
 log in `%APPDATA%\CleanAir\logs` helps a lot.
+
+---
+
+## Support Clean Air
+
+Clean Air is free, with nothing locked and nothing to buy, and it's going to stay that way.
+What keeps it free is support from the people who use it. Every coffee on Ko-fi goes into the
+time it takes to build new widgets, add new sims and keep up with iRacing's changes.
+
+<p>
+  <a href="https://ko-fi.com/twilson"><img src="https://img.shields.io/badge/support%20Clean%20Air-Ko--fi-ff5e6c?style=for-the-badge&logo=kofi&logoColor=white" alt="Support Clean Air on Ko-fi"></a>
+</p>
+
+The **Sponsor** button at the top of this page goes there too, and from the next update the
+app has a **Support Clean Air** link at the bottom of its sidebar.
 
 ---
 
