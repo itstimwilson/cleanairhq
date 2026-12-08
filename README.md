@@ -30,6 +30,26 @@ of it is free.
 
 ---
 
+## New in the latest release
+
+### Pit Board
+
+<img src="docs/images/pit-board.png" alt="The Pit Board in the Broadcast theme: the live iRacing picture, with the relative, track map, traffic and delta flowing around it">
+
+A second screen of widgets: a monitor beside the rig, a tablet stand, or a window to stream.
+Pick a ready-made board or lay out your own, in any theme. Make any widget bigger and the rest
+flow around it. Each widget can sit on the board only, or over the game too, and can have its
+own size, columns and look on the board.
+
+### Game view
+
+The live iRacing picture in a Pit Board tile, captured the way OBS's window capture does, so one
+screen shows the race and your data together. It keeps your screen's shape, and you can crop it
+to any shape. It's off until you turn it on, because it costs more than the other widgets: 30
+frames a second by default, up to 120. iRacing needs to run in a window or borderless.
+
+---
+
 ## The widgets
 
 Every widget can be moved, resized, scaled from 65% to 200%, and given its own opacity and
@@ -89,23 +109,6 @@ About 400 layouts are built in, so the map is there from the first second; recor
 | <img src="docs/images/widgets/pit.png" width="320" alt="Pit helper"> | **Pit helper**: the speed limit and your pit service as you come in. |
 | <img src="docs/images/widgets/traffic.png" width="320" alt="Traffic"> | **Traffic**: a faster class closing from behind, or a slower one you're about to catch. |
 | <img src="docs/images/widgets/session.png" width="320" alt="Session"> | **Session**, **flags**, **weather**, **dash** and **G-force**. |
-
----
-
-## Pit Board
-
-<img src="docs/images/pit-board.png" alt="The Pit Board: standings, lap log, fuel, tyres, lap timing and weather filling a second screen in the light Pit Board theme">
-
-A second screen of widgets: a monitor beside the rig, a tablet stand, or a window to stream.
-Pick a ready-made board or lay out your own, in any theme. Each widget can sit on the board
-only, or over the game too, and can have its own size, columns and look on the board.
-Make any widget bigger and the rest flow around it. *New in 0.15.*
-
-**Game view** puts the live iRacing picture in a board tile, captured the way OBS's window
-capture does, so one screen shows the race and your data together. It's off until you turn it
-on, because it costs more than the other widgets: 30 frames a second by default, up to 120 if
-your PC has room. It keeps your screen's shape, and you can crop it to any shape. iRacing needs
-to run in a window or borderless. *Updated in 0.15.1.*
 
 ---
 
