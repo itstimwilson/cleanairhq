@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/itstimwilson/overcut-releases/releases/latest"><img src="https://img.shields.io/github/v/release/itstimwilson/overcut-releases?label=download&style=for-the-badge&color=e8a33d" alt="Download the latest release"></a>
+  <a href="https://github.com/itstimwilson/overcut-releases/releases/latest"><img src="https://img.shields.io/github/v/release/itstimwilson/overcut-releases?label=download&style=for-the-badge&color=3b9eff" alt="Download the latest release"></a>
   &nbsp;
   <img src="https://img.shields.io/badge/Windows%2010%20%2F%2011-64--bit-2b2f36?style=for-the-badge" alt="Windows 10 / 11, 64-bit">
   &nbsp;
@@ -51,6 +51,7 @@ The cars around you with the real gap to each. Lapped cars in amber, cars lappin
 The whole field, class by class, with your class first.
 - Pin the top 1 to 10, keep yourself in view, and still see each other class's leaders.
 - Official order or live order, and different columns for race, qualifying and practice.
+- On the grid, before the green flag, the whole field shows in starting order.
 - Too narrow? The least important columns step aside instead of being cut off.
 
 ### Spotter
@@ -100,6 +101,11 @@ A second screen of widgets: a monitor beside the rig, a tablet stand, or a windo
 Pick a ready-made board or lay out your own, in any theme. Each widget can sit on the board
 only, or over the game too, and can have its own size, columns and look on the board.
 
+**Game view** puts the live iRacing picture in a board tile, captured the way OBS's window
+capture does, so one screen shows the race and your data together. It's off until you turn it
+on, because it costs more than the other widgets: 30 frames a second by default, up to 120 if
+your PC has room. iRacing needs to run in a window or borderless. *New in 0.14.1.*
+
 ---
 
 ## Make it yours
@@ -147,6 +153,9 @@ warm-up and then a 60-second average, shown as a share of the whole processor th
 Manager shows it. Runs vary by about ±0.15%. Overcut redraws a widget only when something it
 shows has changed, and slow-moving widgets like fuel and tyres at most 5 times a second. Your
 PC will differ: the app's **Performance** page shows its own live CPU and memory use.
+
+The Pit Board's Game view isn't part of that figure: copying a live picture costs more, and
+more again at higher frame rates.
 
 ---
 
