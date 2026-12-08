@@ -28,13 +28,19 @@ of it is free.
 - **Light.** A native Windows app, not a web page in a wrapper. Under 1% of your CPU with every widget on.
 - **Read-only.** It only reads iRacing's telemetry and never writes to the sim, your files or your hardware.
 
+**Quick start:** [download the latest release](https://github.com/itstimwilson/overcut-releases/releases/latest),
+run it, and set iRacing to **borderless or windowed**: overlays can't show over exclusive
+fullscreen. Full steps are under [Install](#install).
+
 ---
 
-## New in the latest release
+## What's new
+
+In 0.16. What changed in every release is on the [releases page](https://github.com/itstimwilson/overcut-releases/releases).
 
 ### Pit Wall
 
-<img src="docs/images/pit-board.png" alt="The Pit Wall in the Broadcast theme: the live iRacing picture, with the relative, track map, traffic and delta flowing around it">
+<img src="docs/images/pit-wall.png" alt="The Pit Wall in the Broadcast theme: the live iRacing picture, with the relative, track map, traffic and delta flowing around it">
 
 A second window with its own widgets and layout, for a spectator TV, a spare monitor, or a team
 screen in the same room. Put it full screen on any display, or in a window you can size and move.
@@ -135,7 +141,6 @@ with a live preview.
 tick what it's for: a car, a type of car (GT3, GT4, open-wheel, ovals and more), races or
 qualifying, a series or a league. The car list is read from your own iRacing install. When
 you get in the car, the profile that fits best comes up; everything else uses your default.
-*New in 0.14.*
 
 <img src="docs/images/app-profiles.png" alt="The Profiles page: the profile on screen and why, every profile with what it comes up for, and the cars, types and sessions for the one selected">
 
@@ -169,7 +174,9 @@ slow-moving widgets like fuel and tyres at most 5 times a second. Your PC will d
 
 1. **[Download the latest release](https://github.com/itstimwilson/overcut-releases/releases/latest)**: `Overcut-x.y.z.exe`, or the `.zip`.
 2. Run it. If Windows shows *"Windows protected your PC"*, click **More info → Run anyway**.
-   Releases are not code-signed yet.
+   Releases are not code-signed yet. To check your download is the real one, run
+   `Get-FileHash .\Overcut-x.y.z.exe` in PowerShell and compare it with the `sha256` in
+   [latest.json](https://github.com/itstimwilson/overcut-releases/releases/latest/download/latest.json).
 3. Click **Install**. It installs for your Windows account only, no admin rights needed.
 
 **Run iRacing in borderless or windowed mode.** Overlays can't show over exclusive fullscreen.
@@ -214,6 +221,12 @@ Capture: OBS's Game Capture doesn't include Overcut.
 **The Live Feed looks washed out or too dark.** Check your TV's HDMI range: set the TV and the
 graphics driver both to Full, or both to Limited.
 
+**Does it work with other sims?** iRacing only for now. Le Mans Ultimate is next on the
+[roadmap](ROADMAP.md).
+
+**Can I run it alongside SimHub or other overlays?** Yes. Overcut only reads telemetry, so it
+doesn't get in their way. Turn off any widget you'd rather take from another app.
+
 **Will it get me in trouble with iRacing?** No. It only reads the telemetry iRacing publishes
 for apps like this, and never sends anything to the sim.
 
@@ -226,6 +239,12 @@ your line and switches to yours if they disagree. For an exact map, record a few
 
 **Bug or idea?** [Open an issue](https://github.com/itstimwilson/overcut-releases/issues). The
 log in `%APPDATA%\Overcut\logs` helps a lot.
+
+---
+
+## License
+
+Overcut is free to use and to share. The source code isn't public.
 
 ---
 
