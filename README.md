@@ -98,7 +98,8 @@ About 400 layouts are built in, so the map is there from the first second; recor
 
 A second screen of widgets: a monitor beside the rig, a tablet stand, or a window to stream.
 Pick a ready-made board or lay out your own, in any theme. Each widget can sit on the board
-only, or over the game too. *New, arriving in the next update.*
+only, or over the game too.
+*New in 0.12.*
 
 ---
 
