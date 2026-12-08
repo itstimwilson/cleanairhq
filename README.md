@@ -32,21 +32,23 @@ of it is free.
 
 ## New in the latest release
 
-### Pit Board
+### Pit Wall
 
-<img src="docs/images/pit-board.png" alt="The Pit Board in the Broadcast theme: the live iRacing picture, with the relative, track map, traffic and delta flowing around it">
+<img src="docs/images/pit-board.png" alt="The Pit Wall in the Broadcast theme: the live iRacing picture, with the relative, track map, traffic and delta flowing around it">
 
-A second screen of widgets: a monitor beside the rig, a tablet stand, or a window to stream.
-Pick a ready-made board or lay out your own, in any theme. Make any widget bigger and the rest
-flow around it. Each widget can sit on the board only, or over the game too, and can have its
-own size, columns and look on the board.
+A second window with its own widgets and layout, for a spectator TV, a spare monitor, or a team
+screen in the same room. Put it full screen on any display, or in a window you can size and move.
+Pick a ready-made layout or make your own: make any widget bigger and the rest flow around it,
+and adding or removing a widget keeps your layout. The Pit Wall, and each widget on it, can
+show always, from the iRacing app's menus on, in a session, only in the car, or only in races.
 
-### Game view
+### Live Feed
 
-The live iRacing picture in a Pit Board tile, captured the way OBS's window capture does, so one
-screen shows the race and your data together. It keeps your screen's shape, and you can crop it
-to any shape. It's off until you turn it on, because it costs more than the other widgets: 30
-frames a second by default, up to 120. iRacing needs to run in a window or borderless.
+Your iRacing picture in the middle of the Pit Wall, with standings, track map, fuel, tyres and
+weather around it. It keeps your screen's shape: fit it whole, fill the tile with no black bars,
+or crop it (16:9, 21:9 or any shape) to cut out iRacing's on-screen boxes. It's off until you add
+it, runs at 30 frames a second unless you raise it, and pauses whenever nothing can see it.
+iRacing needs to run in a window or borderless.
 
 ---
 
@@ -147,19 +149,19 @@ you get in the car, the profile that fits best comes up; everything else uses yo
 
 ## Performance
 
-<img src="docs/images/cpu.png" alt="CPU use with no widgets, a typical set and all 18">
+**Under 1% of your CPU with every widget on.** All 18 widgets measured 0.7–0.9%. Adding the
+Pit Wall full screen on a 4K TV with six widgets measured 1.0–1.1%.
 
-**Under 1% of your CPU with every widget on.** In my tests it measured about half that; the
-1% leaves room for slower PCs and busier races.
+**The Live Feed costs more, and is off until you add it.** With iRacing running, adding the Live
+Feed to the Pit Wall measured about 2.3–2.5% more CPU and about 170–200 MB more memory, at
+30 frames a second in the biggest tile on a 4K HDR TV. Higher frame rates cost more. It pauses
+whenever the Pit Wall is hidden or covered. The **Performance** page shows the widgets and the
+Live Feed apart, so you can see its cost on your own PC.
 
 How it's measured: a Ryzen 7 9800X3D, the app's own demo race supplying the data, a 20-second
 warm-up and then a 60-second average, shown as a share of the whole processor the way Task
-Manager shows it. Runs vary by about ±0.15%. Overcut redraws a widget only when something it
-shows has changed, and slow-moving widgets like fuel and tyres at most 5 times a second. Your
-PC will differ: the app's **Performance** page shows its own live CPU and memory use.
-
-The Pit Board's Game view isn't part of that figure: copying a live picture costs more, and
-more again at higher frame rates.
+Manager shows it. Overcut redraws a widget only when something it shows has changed, and
+slow-moving widgets like fuel and tyres at most 5 times a second. Your PC will differ.
 
 ---
 
@@ -200,7 +202,15 @@ Overcut talks to the internet for two things, and you can turn off both on the *
 
 **Is it really free?** Yes. No paid version, no account, no ads.
 
-**Does it work in VR?** Not yet. Overcut draws on your desktop monitor.
+**Does it work in VR?** Not yet. Overcut draws on your desktop monitor. The Pit Wall and
+Live Feed are for a screen beside the rig, not the headset.
+
+**Does the Pit Wall replace OBS?** No. It's a screen for the room you're in. To stream it, add
+a Window Capture of "Overcut — Pit Wall" in OBS. For overlays over the game, use Display
+Capture: OBS's Game Capture doesn't include Overcut.
+
+**The Live Feed looks washed out or too dark.** Check your TV's HDMI range: set the TV and the
+graphics driver both to Full, or both to Limited.
 
 **Will it get me in trouble with iRacing?** No. It only reads the telemetry iRacing publishes
 for apps like this, and never sends anything to the sim.
