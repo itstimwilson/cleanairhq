@@ -19,7 +19,6 @@
 <p align="center">
   <img src="docs/images/hero.png" alt="Overcut's widgets over a race at Spa: standings, relative, delta, shift lights, track map, fuel, tyres, inputs and more">
 </p>
-<p align="center"><sub>Drawn by the app itself from its built-in demo race. No iRacing footage is used on this page.</sub></p>
 
 I built Overcut because no app had everything I wanted, the good widgets were often behind a
 subscription, and running two or three overlays at once cost frames. So it's one app, and all
