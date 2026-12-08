@@ -50,7 +50,9 @@ Questions, setups to share, or an idea for the next widget? **[Join the Clean Ai
 
 ## What's new
 
-In 0.19 you **edit your layout right where it shows**: every widget gets a label with A− / A+ for
+In 0.20 the **Live Feed keeps the picture on your graphics card**, so it uses about a tenth of the
+CPU it did, and A− / A+ in edit mode change the text inside a widget or Pit Wall tile without
+changing its size. In 0.19 you **edit your layout right where it shows**: every widget gets a label with A− / A+ for
 text size and ✕ to hide it, drags snap to the other widgets and the screen, an edit bar has Undo,
 your profiles and a widgets drawer, and the Pit Wall is arranged on the Pit Wall itself. In 0.18, a **Preview widgets** switch in the sidebar puts every widget you've switched on up on
 screen at once, in or out of a race, so you can see your setup without driving out. In 0.17,
@@ -176,10 +178,13 @@ you get in the car, the profile that fits best comes up; everything else uses yo
 **Under 1% of your CPU with every widget on.** All 18 widgets measured 0.7–0.9%. Adding the
 Pit Wall full screen on a 4K TV with six widgets measured 1.0–1.1%.
 
-**The Live Feed costs more, and is off until you add it.** With iRacing running, adding the Live
-Feed to the Pit Wall measured about 2.3–2.5% more CPU and about 170–200 MB more memory, at
-30 frames a second in the biggest tile on a 4K HDR TV. Higher frame rates cost more. It pauses
-whenever the Pit Wall is hidden or covered. The **Performance** page shows the widgets and the
+**The Live Feed is light too, and off until you add it.** From 0.20 the picture stays on your
+graphics card from capture to screen. At 30 frames a second, capturing a 4K test window that
+changes every frame, the feed added about 0.2–0.25% CPU and about 120 MB of memory. The old way,
+which copied every frame through the CPU, added about 2.4% and 350 MB in the same test. It hasn't
+been measured in a live iRacing session yet. Higher frame rates cost more. If your PC can't keep
+it on the graphics card, it copies frames the old way by itself. It pauses whenever the Pit Wall is
+hidden or covered. The **Performance** page shows the widgets and the
 Live Feed apart, so you can see its cost on your own PC.
 
 How it's measured: a Ryzen 7 9800X3D, the app's own demo race supplying the data, a 20-second

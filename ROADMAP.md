@@ -7,8 +7,6 @@ idea, or want something moved up? [Open an issue](https://github.com/itstimwilso
 
 - **Pit Wall in OBS.** Add the Pit Wall, or single widgets, to OBS as their own sources, so
   you don't have to capture a window.
-- **A cheaper Live Feed.** Keep the picture on the graphics card from start to finish, instead
-  of copying every frame through the CPU. This should make the Live Feed cost less.
 - **Any window as a Pit Wall tile.** Put another app's window in a tile, the way the Live Feed
   shows iRacing: stream chat, a camera, a timing page or a team app.
 
@@ -17,6 +15,7 @@ idea, or want something moved up? [Open an issue](https://github.com/itstimwilso
 Things that should already work, but haven't been tried enough yet:
 
 - a 3-hour session with the Live Feed on
+- the Live Feed on the graphics card (new in 0.20) in a live iRacing session, on an HDR TV, and at 60 and 120 frames a second
 - putting the PC to sleep and waking it mid-session
 - changing iRacing's resolution mid-session
 - a 60 Hz TV as the Pit Wall
@@ -32,8 +31,6 @@ make it happen yet. If you see it, a screenshot and your screen size in an issue
 - **Layouts to share.** Download other people's layouts and themes from inside the app.
 - **Stream Deck.** Show, hide and switch profiles from a Stream Deck button.
 - **Code signing**, so Windows stops warning when you install.
-- **Bigger text for TVs.** A text-size setting for the Pit Wall seen from across the room.
-  Tiles already scale their text to fit, so this waits until people ask for it.
 
 ## Maybe, much later
 
