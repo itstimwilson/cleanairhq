@@ -46,8 +46,10 @@ fullscreen. Full steps are under [Install](#install).
 
 ## What's new
 
-In 0.17, **Overcut is now Clean Air**: same app, new name and icon. Your settings and layouts
-carry over by themselves, and Overcut offers the update in the app as usual. 0.16 added the Pit Wall and the Live Feed. What changed in every release is on the [releases page](https://github.com/itstimwilson/cleanairhq/releases).
+In 0.18, a **Preview widgets** switch in the sidebar puts every widget you've switched on up on
+screen at once, in or out of a race, so you can see your setup without driving out. In 0.17,
+**Overcut became Clean Air**: same app, new name and icon, with your settings and layouts carried
+over. 0.16 added the Pit Wall and the Live Feed. What changed in every release is on the [releases page](https://github.com/itstimwilson/cleanairhq/releases).
 
 ### Pit Wall
 
@@ -265,8 +267,8 @@ time it takes to build new widgets, add new sims and keep up with iRacing's chan
   <a href="https://ko-fi.com/twilson"><img src="https://img.shields.io/badge/support%20Clean%20Air-Ko--fi-ff5e6c?style=for-the-badge&logo=kofi&logoColor=white" alt="Support Clean Air on Ko-fi"></a>
 </p>
 
-The **Sponsor** button at the top of this page goes there too, and from the next update the
-app has a **Support Clean Air** link at the bottom of its sidebar.
+The **Sponsor** button at the top of this page goes there too, and the app has a
+**Support Clean Air** link at the bottom of its sidebar.
 
 ---
 
