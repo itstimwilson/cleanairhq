@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/itstimwilson/cleanair-releases/releases/latest"><img src="https://img.shields.io/github/v/release/itstimwilson/cleanair-releases?label=download&style=for-the-badge&color=3b9eff" alt="Download the latest release"></a>
+  <a href="https://github.com/itstimwilson/cleanairhq/releases/latest"><img src="https://img.shields.io/github/v/release/itstimwilson/cleanairhq?label=download&style=for-the-badge&color=3b9eff" alt="Download the latest release"></a>
   &nbsp;
   <img src="https://img.shields.io/badge/Windows%2010%20%2F%2011-64--bit-2b2f36?style=for-the-badge" alt="Windows 10 / 11, 64-bit">
   &nbsp;
@@ -28,7 +28,7 @@ of it is free.
 - **Light.** A native Windows app, not a web page in a wrapper. Under 1% of your CPU with every widget on.
 - **Read-only.** It only reads iRacing's telemetry and never writes to the sim, your files or your hardware.
 
-**Quick start:** [download the latest release](https://github.com/itstimwilson/cleanair-releases/releases/latest),
+**Quick start:** [download the latest release](https://github.com/itstimwilson/cleanairhq/releases/latest),
 run it, and set iRacing to **borderless or windowed**: overlays can't show over exclusive
 fullscreen. Full steps are under [Install](#install).
 
@@ -41,7 +41,7 @@ fullscreen. Full steps are under [Install](#install).
 ## What's new
 
 In 0.17, **Overcut is now Clean Air**: same app, new name and icon. Your settings and layouts
-carry over by themselves, and Overcut offers the update in the app as usual. 0.16 added the Pit Wall and the Live Feed. What changed in every release is on the [releases page](https://github.com/itstimwilson/cleanair-releases/releases).
+carry over by themselves, and Overcut offers the update in the app as usual. 0.16 added the Pit Wall and the Live Feed. What changed in every release is on the [releases page](https://github.com/itstimwilson/cleanairhq/releases).
 
 ### Pit Wall
 
@@ -177,11 +177,11 @@ slow-moving widgets like fuel and tyres at most 5 times a second. Your PC will d
 
 ## Install
 
-1. **[Download the latest release](https://github.com/itstimwilson/cleanair-releases/releases/latest)**: `CleanAir-x.y.z.exe`, or the `.zip`.
+1. **[Download the latest release](https://github.com/itstimwilson/cleanairhq/releases/latest)**: `CleanAir-x.y.z.exe`, or the `.zip`.
 2. Run it. If Windows shows *"Windows protected your PC"*, click **More info → Run anyway**.
    Releases are not code-signed yet. To check your download is the real one, run
    `Get-FileHash .\CleanAir-x.y.z.exe` in PowerShell and compare it with the `sha256` in
-   [latest.json](https://github.com/itstimwilson/cleanair-releases/releases/latest/download/latest.json).
+   [latest.json](https://github.com/itstimwilson/cleanairhq/releases/latest/download/latest.json).
 3. Click **Install**. It installs for your Windows account only, no admin rights needed.
 
 **Run iRacing in borderless or windowed mode.** Overlays can't show over exclusive fullscreen.
@@ -242,7 +242,7 @@ your line and switches to yours if they disagree. For an exact map, record a few
 
 **What's coming next?** See the [roadmap](ROADMAP.md).
 
-**Bug or idea?** [Open an issue](https://github.com/itstimwilson/cleanair-releases/issues). The
+**Bug or idea?** [Open an issue](https://github.com/itstimwilson/cleanairhq/issues). The
 log in `%APPDATA%\CleanAir\logs` helps a lot.
 
 ---
