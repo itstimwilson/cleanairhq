@@ -16,6 +16,8 @@
   <img src="https://img.shields.io/badge/price-free-2b2f36?style=for-the-badge" alt="Free">
   &nbsp;
   <a href="https://ko-fi.com/twilson"><img src="https://img.shields.io/badge/support-Ko--fi-ff5e6c?style=for-the-badge&logo=kofi&logoColor=white" alt="Support Clean Air on Ko-fi"></a>
+  &nbsp;
+  <a href="https://discord.gg/eCnqstVmHq"><img src="https://img.shields.io/badge/chat-Discord-5865f2?style=for-the-badge&logo=discord&logoColor=white" alt="Join the Clean Air Discord"></a>
 </p>
 
 <p align="center">
@@ -37,6 +39,8 @@ keep adding new things.
 **Quick start:** [download the latest release](https://github.com/itstimwilson/cleanairhq/releases/latest),
 run it, and set iRacing to **borderless or windowed**: overlays can't show over exclusive
 fullscreen. Full steps are under [Install](#install).
+
+Questions, setups to share, or an idea for the next widget? **[Join the Clean Air Discord](https://discord.gg/eCnqstVmHq)**.
 
 <p align="center">
   <img src="docs/images/app-tour.gif" alt="A quick look around the Clean Air app: the Relative's settings with a live preview, the track map, the Layout page, the Pit Wall, themes and profiles">
@@ -252,7 +256,7 @@ your line and switches to yours if they disagree. For an exact map, record a few
 
 **What's coming next?** See the [roadmap](ROADMAP.md).
 
-**Bug or idea?** [Open an issue](https://github.com/itstimwilson/cleanairhq/issues). The
+**Bug or idea?** [Open an issue](https://github.com/itstimwilson/cleanairhq/issues) or say so on [Discord](https://discord.gg/eCnqstVmHq). The
 log in `%APPDATA%\CleanAir\logs` helps a lot.
 
 ---
