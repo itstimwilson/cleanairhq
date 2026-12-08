@@ -32,6 +32,10 @@ of it is free.
 run it, and set iRacing to **borderless or windowed**: overlays can't show over exclusive
 fullscreen. Full steps are under [Install](#install).
 
+<p align="center">
+  <img src="docs/images/app-tour.gif" alt="A quick look around the Overcut app: the Relative's settings with a live preview, the track map, the Layout page, the Pit Wall, themes and profiles">
+</p>
+
 ---
 
 ## What's new
