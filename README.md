@@ -1,15 +1,15 @@
 <p align="center">
-  <img src="docs/images/icon.png" width="112" alt="Overcut icon">
+  <img src="docs/images/icon.png" width="112" alt="Clean Air icon">
 </p>
 
-<h1 align="center">Overcut</h1>
+<h1 align="center">Clean Air</h1>
 
 <p align="center">
   <b>Every iRacing overlay you need, in one free app.</b>
 </p>
 
 <p align="center">
-  <a href="https://github.com/itstimwilson/overcut-releases/releases/latest"><img src="https://img.shields.io/github/v/release/itstimwilson/overcut-releases?label=download&style=for-the-badge&color=3b9eff" alt="Download the latest release"></a>
+  <a href="https://github.com/itstimwilson/cleanair-releases/releases/latest"><img src="https://img.shields.io/github/v/release/itstimwilson/cleanair-releases?label=download&style=for-the-badge&color=3b9eff" alt="Download the latest release"></a>
   &nbsp;
   <img src="https://img.shields.io/badge/Windows%2010%20%2F%2011-64--bit-2b2f36?style=for-the-badge" alt="Windows 10 / 11, 64-bit">
   &nbsp;
@@ -17,10 +17,10 @@
 </p>
 
 <p align="center">
-  <img src="docs/images/hero.png" alt="Overcut's widgets over a race at Spa: standings, relative, delta, shift lights, track map, fuel, tyres, inputs and more">
+  <img src="docs/images/hero.png" alt="Clean Air's widgets over a race at Spa: standings, relative, delta, shift lights, track map, fuel, tyres, inputs and more">
 </p>
 
-I built Overcut because no app had everything I wanted, the good widgets were often behind a
+I built Clean Air because no app had everything I wanted, the good widgets were often behind a
 subscription, and running two or three overlays at once cost frames. So it's one app, and all
 of it is free.
 
@@ -28,19 +28,20 @@ of it is free.
 - **Light.** A native Windows app, not a web page in a wrapper. Under 1% of your CPU with every widget on.
 - **Read-only.** It only reads iRacing's telemetry and never writes to the sim, your files or your hardware.
 
-**Quick start:** [download the latest release](https://github.com/itstimwilson/overcut-releases/releases/latest),
+**Quick start:** [download the latest release](https://github.com/itstimwilson/cleanair-releases/releases/latest),
 run it, and set iRacing to **borderless or windowed**: overlays can't show over exclusive
 fullscreen. Full steps are under [Install](#install).
 
 <p align="center">
-  <img src="docs/images/app-tour.gif" alt="A quick look around the Overcut app: the Relative's settings with a live preview, the track map, the Layout page, the Pit Wall, themes and profiles">
+  <img src="docs/images/app-tour.gif" alt="A quick look around the Clean Air app: the Relative's settings with a live preview, the track map, the Layout page, the Pit Wall, themes and profiles">
 </p>
 
 ---
 
 ## What's new
 
-In 0.16. What changed in every release is on the [releases page](https://github.com/itstimwilson/overcut-releases/releases).
+In 0.17, **Overcut is now Clean Air**: same app, new name and icon. Your settings and layouts
+carry over by themselves, and Overcut offers the update in the app as usual. 0.16 added the Pit Wall and the Live Feed. What changed in every release is on the [releases page](https://github.com/itstimwilson/cleanair-releases/releases).
 
 ### Pit Wall
 
@@ -102,7 +103,7 @@ save to make it one more lap, and which lap to pit on and how much to add.
 
 The whole circuit, a minimap that follows you, or a lap bar. Corner numbers and the pit lane.
 About 400 layouts are built in, so the map is there from the first second; record a few laps
-(Alt+L in the car) and Overcut builds an exact map from your own telemetry.
+(Alt+L in the car) and Clean Air builds an exact map from your own telemetry.
 
 ### Delta, inputs and shift lights
 
@@ -139,7 +140,7 @@ League themes add your league's colours and logo to the Relative and Standings.
 **Simple to set up.** Every widget is a tile with an on/off switch; click it for its own page
 with a live preview.
 
-<img src="docs/images/app-widgets.png" alt="The Overcut app: widgets as tiles with on/off switches">
+<img src="docs/images/app-widgets.png" alt="The Clean Air app: widgets as tiles with on/off switches">
 
 **Profiles that switch by themselves.** Make a profile for anything you drive differently and
 tick what it's for: a car, a type of car (GT3, GT4, open-wheel, ovals and more), races or
@@ -169,38 +170,38 @@ Live Feed apart, so you can see its cost on your own PC.
 
 How it's measured: a Ryzen 7 9800X3D, the app's own demo race supplying the data, a 20-second
 warm-up and then a 60-second average, shown as a share of the whole processor the way Task
-Manager shows it. Overcut redraws a widget only when something it shows has changed, and
+Manager shows it. Clean Air redraws a widget only when something it shows has changed, and
 slow-moving widgets like fuel and tyres at most 5 times a second. Your PC will differ.
 
 ---
 
 ## Install
 
-1. **[Download the latest release](https://github.com/itstimwilson/overcut-releases/releases/latest)**: `Overcut-x.y.z.exe`, or the `.zip`.
+1. **[Download the latest release](https://github.com/itstimwilson/cleanair-releases/releases/latest)**: `CleanAir-x.y.z.exe`, or the `.zip`.
 2. Run it. If Windows shows *"Windows protected your PC"*, click **More info → Run anyway**.
    Releases are not code-signed yet. To check your download is the real one, run
-   `Get-FileHash .\Overcut-x.y.z.exe` in PowerShell and compare it with the `sha256` in
-   [latest.json](https://github.com/itstimwilson/overcut-releases/releases/latest/download/latest.json).
+   `Get-FileHash .\CleanAir-x.y.z.exe` in PowerShell and compare it with the `sha256` in
+   [latest.json](https://github.com/itstimwilson/cleanair-releases/releases/latest/download/latest.json).
 3. Click **Install**. It installs for your Windows account only, no admin rights needed.
 
 **Run iRacing in borderless or windowed mode.** Overlays can't show over exclusive fullscreen.
 
 **Updates** are offered in the app with an **Update now** button. Nothing downloads until you
-press it, and you're never interrupted on track. Your settings live in `%APPDATA%\Overcut`,
+press it, and you're never interrupted on track. Your settings live in `%APPDATA%\CleanAir`,
 so updates never touch them.
 
-**Coming from iRacing Overlay?** Same app, renamed in 0.9. Your settings and layouts carry over.
+**Coming from Overcut or iRacing Overlay?** Same app: it was called Overcut up to 0.16 and iRacing Overlay before 0.9. Installing or updating replaces the old install, and your settings, layouts and profiles carry over.
 
-**Uninstall** from Windows Settings → Apps → Installed apps → Overcut.
+**Uninstall** from Windows Settings → Apps → Installed apps → Clean Air.
 
 ---
 
 ## Privacy
 
-Overcut talks to the internet for two things, and you can turn off both on the **About & updates** page:
+Clean Air talks to the internet for two things, and you can turn off both on the **About & updates** page:
 
 - **The update check**, when the app starts.
-- **An anonymous usage count**, on by default. While Overcut runs, it downloads a tiny file
+- **An anonymous usage count**, on by default. While Clean Air runs, it downloads a tiny file
   from its own GitHub releases every 10 minutes (a different one while you're on track), plus
   one a day, week and month, and once on install. GitHub counts the downloads, which tells me
   how many people use it and how many are racing right now. Nothing else is sent: no ID, no
@@ -213,14 +214,14 @@ Overcut talks to the internet for two things, and you can turn off both on the *
 
 **Is it really free?** Yes. No paid version, no account, no ads.
 
-**Does it work in VR?** Not yet. Overcut draws on your desktop monitor. The Pit Wall and
+**Does it work in VR?** Not yet. Clean Air draws on your desktop monitor. The Pit Wall and
 Live Feed are for a screen beside the rig, not the headset.
 
 **Does the Pit Wall replace OBS?** No. It's a screen for the room you're in. To stream it, add
 a Display Capture of the screen the Pit Wall is on. A Window Capture won't work: each tile on
 the Pit Wall is its own window, so it comes out black. A proper OBS source for the Pit Wall is
 on the [roadmap](ROADMAP.md). For overlays over the game, use Display
-Capture: OBS's Game Capture doesn't include Overcut.
+Capture: OBS's Game Capture doesn't include Clean Air.
 
 **The Live Feed looks washed out or too dark.** Check your TV's HDMI range: set the TV and the
 graphics driver both to Full, or both to Limited.
@@ -228,27 +229,27 @@ graphics driver both to Full, or both to Limited.
 **Does it work with other sims?** iRacing only for now. Le Mans Ultimate is next on the
 [roadmap](ROADMAP.md).
 
-**Can I run it alongside SimHub or other overlays?** Yes. Overcut only reads telemetry, so it
+**Can I run it alongside SimHub or other overlays?** Yes. Clean Air only reads telemetry, so it
 doesn't get in their way. Turn off any widget you'd rather take from another app.
 
 **Will it get me in trouble with iRacing?** No. It only reads the telemetry iRacing publishes
 for apps like this, and never sends anything to the sim.
 
-**My track map looks a bit off.** Drive one clean lap: Overcut checks the built-in map against
+**My track map looks a bit off.** Drive one clean lap: Clean Air checks the built-in map against
 your line and switches to yours if they disagree. For an exact map, record a few laps with Alt+L.
 
 **Why can't I see other cars?** There are none in a solo Test Drive. Join a practice or race session.
 
 **What's coming next?** See the [roadmap](ROADMAP.md).
 
-**Bug or idea?** [Open an issue](https://github.com/itstimwilson/overcut-releases/issues). The
-log in `%APPDATA%\Overcut\logs` helps a lot.
+**Bug or idea?** [Open an issue](https://github.com/itstimwilson/cleanair-releases/issues). The
+log in `%APPDATA%\CleanAir\logs` helps a lot.
 
 ---
 
 ## License
 
-Overcut is free to use and to share. The source code isn't public.
+Clean Air is free to use and to share. The source code isn't public.
 
 ---
 
@@ -259,5 +260,5 @@ Overcut is free to use and to share. The source code isn't public.
 - [YamlDotNet](https://github.com/aaubry/YamlDotNet) (MIT) reads iRacing's session info.
 - Full notices are in `THIRD-PARTY-NOTICES.txt`, in every download.
 
-<sub>Overcut is an independent project. It is not made by, endorsed by or affiliated with
+<sub>Clean Air is an independent project. It is not made by, endorsed by or affiliated with
 iRacing.com Motorsport Simulations. iRacing is a trademark of its owner.</sub>
