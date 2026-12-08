@@ -98,8 +98,7 @@ About 400 layouts are built in, so the map is there from the first second; recor
 
 A second screen of widgets: a monitor beside the rig, a tablet stand, or a window to stream.
 Pick a ready-made board or lay out your own, in any theme. Each widget can sit on the board
-only, or over the game too.
-*New in 0.12.*
+only, or over the game too, and can have its own size, columns and look on the board.
 
 ---
 
@@ -120,11 +119,18 @@ with a live preview.
 
 <img src="docs/images/app-widgets.png" alt="The Overcut app: widgets as tiles with on/off switches">
 
+**Profiles that switch by themselves.** Make a profile for anything you drive differently and
+tick what it's for: a car, a type of car (GT3, GT4, open-wheel, ovals and more), races or
+qualifying, a series or a league. The car list is read from your own iRacing install. When
+you get in the car, the profile that fits best comes up; everything else uses your default.
+*New in 0.14.*
+
+<img src="docs/images/app-profiles.png" alt="The Profiles page: the profile on screen and why, every profile with what it comes up for, and the cars, types and sessions for the one selected">
+
 - **Move things your way:** drag widgets on screen (Ctrl+Shift+E), or on the Layout page with snapping.
-- **Layouts that follow you:** one layout for everything, plus layouts per car, and profiles that switch by series, league or session.
 - **Show only when you want:** only in the car, hide in the garage and replays, or always.
 - **Hotkeys** for edit mode, hiding everything, and any single widget.
-- **Share** a layout or theme, or back up everything in one file.
+- **Share** a profile or theme, or back up everything in one file.
 - **Demo mode**, so you can set it all up with iRacing closed.
 
 ---
