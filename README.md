@@ -206,7 +206,9 @@ Overcut talks to the internet for two things, and you can turn off both on the *
 Live Feed are for a screen beside the rig, not the headset.
 
 **Does the Pit Wall replace OBS?** No. It's a screen for the room you're in. To stream it, add
-a Window Capture of "Overcut — Pit Wall" in OBS. For overlays over the game, use Display
+a Display Capture of the screen the Pit Wall is on. A Window Capture won't work: each tile on
+the Pit Wall is its own window, so it comes out black. A proper OBS source for the Pit Wall is
+on the [roadmap](ROADMAP.md). For overlays over the game, use Display
 Capture: OBS's Game Capture doesn't include Overcut.
 
 **The Live Feed looks washed out or too dark.** Check your TV's HDMI range: set the TV and the
