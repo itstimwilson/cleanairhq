@@ -99,6 +99,7 @@ About 400 layouts are built in, so the map is there from the first second; recor
 A second screen of widgets: a monitor beside the rig, a tablet stand, or a window to stream.
 Pick a ready-made board or lay out your own, in any theme. Each widget can sit on the board
 only, or over the game too, and can have its own size, columns and look on the board.
+Make any widget bigger and the rest flow around it. *New in 0.15.*
 
 **Game view** puts the live iRacing picture in a board tile, captured the way OBS's window
 capture does, so one screen shows the race and your data together. It's off until you turn it
