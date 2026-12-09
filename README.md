@@ -21,7 +21,7 @@
 </p>
 
 <p align="center">
-  <img src="docs/images/hero.png" alt="Clean Air's widgets over a race at Spa: standings, relative, delta, shift lights, track map, fuel, tyres, inputs and more">
+  <img src="docs/images/hero.png" alt="Clean Air on a qualifying lap at Road Atlanta: standings by class, the relative, the delta bar, lap timing and inputs over iRacing">
 </p>
 
 I built Clean Air because no app had everything I wanted, the good widgets were often behind a
@@ -43,6 +43,9 @@ fullscreen). Questions or ideas? **[Join the Discord](https://discord.gg/eCnqstV
 
 ## What's new
 
+- **0.21:** you save your changes: a bar across the top shows what's unsaved, with Save, Save as
+  new profile and Discard. The Pit Wall and the overlays are separate, each with its own widgets
+  and settings. Gaps on the Relative and the Delta bar use iRacing's own timing.
 - **0.20:** the Live Feed keeps the picture on your graphics card and uses a tenth of the
   CPU it did. A− / A+ in edit mode change a widget's text size, not its box.
 - **0.19:** edit your layout right where it shows, with snapping, Undo and a widgets drawer, and
@@ -53,11 +56,12 @@ Every release is on the [releases page](https://github.com/itstimwilson/cleanair
 
 ### Pit Wall
 
-<img src="docs/images/pit-wall.png" alt="The Pit Wall in the Broadcast theme: the live iRacing picture, with the relative, track map, traffic and delta flowing around it">
+<img src="docs/images/pit-wall.png" alt="The Pit Wall on a 4K TV during qualifying at Road Atlanta: the live iRacing picture with standings, track map, weather, fuel, tyres and the lap log around it">
 
-A second window with its own widgets and layout, for a spectator TV, a spare monitor or a team
-screen. Full screen on any display, or in a window. Pick a ready-made layout or make your own:
-make any widget bigger and the rest flow around it. It can show always, in a session, only in
+A second window with its own widgets, layout and settings, for a spectator TV, a spare monitor
+or a team screen. It's set up on its own page and never changes the overlays over your game.
+Full screen on any display, or in a window. Pick a ready-made layout or make your own: make
+any widget bigger and the rest flow around it. It can show always, in a session, only in
 the car, or only in races.
 
 ### Live Feed
@@ -149,9 +153,12 @@ with a live preview.
 
 **Profiles that switch by themselves.** Make a profile for a car, a type of car (GT3, open-wheel,
 ovals and more), a session type, a series or a league. When you get in the car, the profile that
-fits best comes up.
+fits best comes up. Your changes show at once and go into the profile when you save, so a
+profile is always the way you left it.
 
 <img src="docs/images/app-profiles.png" alt="The Profiles page: the profile on screen and why, every profile with what it comes up for, and the cars, types and sessions for the one selected">
+
+<img src="docs/images/app-save-bar.png" alt="The bar across the top of the app when there are unsaved changes: Save to Default, Save as new profile and Discard">
 
 - **Move things your way:** drag widgets on screen (Ctrl+Shift+E), or on the Layout page with snapping.
 - **Show only when you want:** only in the car, hide in the garage and replays, or always.
