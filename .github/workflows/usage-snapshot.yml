@@ -33,14 +33,14 @@ jobs:
           now=$(date -u +%Y-%m-%dT%H:%M:%SZ)
           gh api "repos/$REPO/releases?per_page=100" --paginate | jq -s -c --arg t "$now" '
             [.[][]] as $rels
-            | def kind(n): if (n | test("^(CleanAir|Overcut)-.*\.exe$")) then "exe"
-                           elif (n | test("\.zip$")) then "zip"
+            | def kind(n): if (n | test("^(CleanAir|Overcut)-.*[.]exe$")) then "exe"
+                           elif (n | test("[.]zip$")) then "zip"
                            elif (n == "latest.json" or n == "beta.json") then "feed"
-                           else (n | sub("\.txt$"; "")) end;
+                           else (n | sub("[.]txt$"; "")) end;
             { t: $t,
               k: ([$rels[].assets[] | { k: kind(.name), c: .download_count }] | group_by(.k) | map({ (.[0].k): (map(.c) | add) }) | add // {}),
               v: ([$rels[] | { tag: .tag_name,
-                                a: ([.assets[] | select(.name | test("^(install|day|week|month|ping|live)\.txt$")) | { (.name | sub("\.txt$"; "")): .download_count }] | add) }
+                                a: ([.assets[] | select(.name | test("^(install|day|week|month|ping|live)[.]txt$")) | { (.name | sub("[.]txt$"; "")): .download_count }] | add) }
                    | select(.a != null) | { (.tag): .a }] | add // {}) }' > now.json
           cat now.json >> hourly.jsonl
           tail -n 336 hourly.jsonl > hourly.tmp && mv hourly.tmp hourly.jsonl   # the last 14 days
