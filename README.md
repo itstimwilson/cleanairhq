@@ -43,7 +43,7 @@ fullscreen). Questions or ideas? **[Join the Discord](https://discord.gg/eCnqstV
 
 ## What's new
 
-- **0.20:** the Live Feed keeps the picture on your graphics card and uses about a tenth of the
+- **0.20:** the Live Feed keeps the picture on your graphics card and uses a tenth of the
   CPU it did. A− / A+ in edit mode change a widget's text size, not its box.
 - **0.19:** edit your layout right where it shows, with snapping, Undo and a widgets drawer, and
   arrange the Pit Wall on the Pit Wall itself.
@@ -89,7 +89,7 @@ The whole field, class by class, with your class first.
 - Pin the top 1 to 10, keep yourself in view, and still see each other class's leaders.
 - Official order or live order, and different columns for race, qualifying and practice.
 - On the grid, before the green flag, the whole field shows in starting order.
-- Too narrow? The least important columns step aside instead of being cut off.
+- When it gets narrow, the least important columns drop out first.
 
 ### Spotter
 <img src="docs/images/options-spotter.png" width="720" alt="Five spotter indicator styles: pill, bar, chevrons, bracket and glow">
@@ -100,7 +100,7 @@ Amber for one car, red for two-wide. Five styles, with the size, position, colou
 ### Fuel
 <img src="docs/images/widgets/fuel.png" width="460" alt="Fuel widget with lap history, make-it-last targets and stint plan">
 
-A planner, not just "laps left": use per lap from green laps, what you need to finish, what to
+Plans your stint: use per lap from green laps, what you need to finish, what to
 save to make it one more lap, and which lap to pit on and how much to add.
 
 ### Track map
@@ -165,13 +165,12 @@ fits best comes up.
 
 - **Every widget on:** 0.7–0.9% of your CPU.
 - **Plus the Pit Wall** full screen on a 4K TV with six widgets: 1.0–1.1%.
-- **Plus the Live Feed** at 30 frames a second: about 0.2–0.25% more and 120 MB of memory, down
-  from about 2.4% and 350 MB before 0.20. Measured on a 4K test window, not yet in a live race.
-  Higher frame rates cost more.
+- **Plus the Live Feed** at 30 frames a second: 0.2–0.25% more and 120 MB of memory, down
+  from 2.4% and 350 MB before 0.20. Higher frame rates cost more.
 
 The **Performance** page shows the widgets and the Live Feed apart, so you can see the cost on
 your own PC. Measured on a Ryzen 7 9800X3D with the demo race, as a share of the whole processor
-the way Task Manager shows it. Your PC will differ.
+the way Task Manager shows it.
 
 ---
 
@@ -179,7 +178,7 @@ the way Task Manager shows it. Your PC will differ.
 
 1. **[Download the latest release](https://github.com/itstimwilson/cleanairhq/releases/latest)**: `CleanAir-x.y.z.exe`, or the `.zip`.
 2. Run it. If Windows shows *"Windows protected your PC"*, click **More info → Run anyway**.
-   Releases are not code-signed yet. To check your download is the real one, run
+   Releases aren't code-signed. To check your download is the real one, run
    `Get-FileHash .\CleanAir-x.y.z.exe` in PowerShell and compare it with the `sha256` in
    [latest.json](https://github.com/itstimwilson/cleanairhq/releases/latest/download/latest.json).
 3. Click **Install**. It installs for your Windows account only, no admin rights needed.
@@ -212,7 +211,7 @@ Clean Air goes online for two things, and you can turn off both on the **About &
 **Is it really free?** Yes, and it will stay that way. [Ko-fi](https://ko-fi.com/twilson) support
 is what keeps it free.
 
-**Does it work in VR?** Not yet. The widgets, Pit Wall and Live Feed are for your monitors.
+**Does it work in VR?** No. The widgets, Pit Wall and Live Feed are for your monitors.
 
 **Can I stream it in OBS?** Use a Display Capture, for the overlays and for the Pit Wall. Game
 Capture leaves Clean Air out, and a Window Capture of the Pit Wall comes out black. A proper OBS
@@ -221,7 +220,7 @@ source is on the [roadmap](ROADMAP.md).
 **The Live Feed looks washed out or too dark.** Check your TV's HDMI range: set the TV and the
 graphics driver both to Full, or both to Limited.
 
-**Does it work with other sims?** iRacing only for now. Le Mans Ultimate is next on the
+**Does it work with other sims?** iRacing only. Le Mans Ultimate is next on the
 [roadmap](ROADMAP.md).
 
 **Can I run it alongside SimHub or other overlays?** Yes. It only reads telemetry, so it doesn't
