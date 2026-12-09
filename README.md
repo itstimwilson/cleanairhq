@@ -26,6 +26,8 @@
 
 I built Clean Air because no app had everything I wanted, the good widgets were often behind a
 subscription, and running several overlays cost frames. So it's one app, and all of it is free.
+It's a one-person project: I build it on my own, and it grows with what I want in my own rig and
+the best ideas from the people who race with it.
 
 - **18 widgets, nothing locked.** No paid tier, no account, no ads.
 - **Light.** A native Windows app, under 1% of your CPU with every widget on.
@@ -33,7 +35,8 @@ subscription, and running several overlays cost frames. So it's one app, and all
 
 **Quick start:** [download the latest release](https://github.com/itstimwilson/cleanairhq/releases/latest),
 run it, and set iRacing to **borderless or windowed** (overlays can't show over exclusive
-fullscreen). Questions or ideas? **[Join the Discord](https://discord.gg/eCnqstVmHq)**.
+fullscreen). Questions or ideas? **[Join the Discord](https://discord.gg/eCnqstVmHq)**: it's
+where new features get picked, and where you talk to me directly.
 
 <p align="center">
   <img src="docs/images/app-tour.gif" alt="A quick look around the Clean Air app: the widgets, the Relative, Standings and Track Map settings with live previews, the Layout page, the Pit Wall, themes and profiles">
@@ -215,8 +218,11 @@ Clean Air goes online for two things, and you can turn off both on the **About &
 
 ## FAQ
 
-**Is it really free?** Yes, and it will stay that way. [Ko-fi](https://ko-fi.com/twilson) support
-is what keeps it free.
+**Is it really free?** Yes, and it will stay that way. Clean Air is built by one person, and
+[Ko-fi](https://ko-fi.com/twilson) support is what keeps it free.
+
+**Who makes it?** Just me, Tim. I race with it, add what I want in my own setup, and build the
+best suggestions from the [Discord](https://discord.gg/eCnqstVmHq).
 
 **Does it work in VR?** No. The widgets, Pit Wall and Live Feed are for your monitors.
 
@@ -250,11 +256,17 @@ log in `%APPDATA%\CleanAir\logs` helps a lot.
 
 ## Support Clean Air
 
-Clean Air is free and will stay that way. If it helps your racing, a coffee on Ko-fi pays for the
-time that goes into new widgets, new sims and keeping up with iRacing.
+Clean Air is free and will stay that way. It's built by one person, in my own time: every widget,
+every release and every fix. If it helps your racing, a coffee on Ko-fi pays for the time that goes
+into new widgets, new sims and keeping up with iRacing.
+
+Not a tipper? Join the [Discord](https://discord.gg/eCnqstVmHq). Tell me what you want in your
+setup, report what breaks, and help pick what comes next. That helps just as much.
 
 <p>
   <a href="https://ko-fi.com/twilson"><img src="https://img.shields.io/badge/support%20Clean%20Air-Ko--fi-ff5e6c?style=for-the-badge&logo=kofi&logoColor=white" alt="Support Clean Air on Ko-fi"></a>
+  &nbsp;
+  <a href="https://discord.gg/eCnqstVmHq"><img src="https://img.shields.io/badge/join%20the-Discord-5865f2?style=for-the-badge&logo=discord&logoColor=white" alt="Join the Clean Air Discord"></a>
 </p>
 
 ---
