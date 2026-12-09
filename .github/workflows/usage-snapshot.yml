@@ -1,0 +1,54 @@
+# Hourly snapshot of Clean Air's anonymous usage count.
+#
+# The app downloads tiny files from its own release (install/day/week/month/ping/live.txt) and
+# GitHub counts the downloads; nothing else is sent. This job copies those public counters, and
+# the exe/zip/feed download counts, into the "stats" branch once an hour, so the totals can be
+# turned into "per day" and "right now". It reads only GitHub's public release data.
+name: Usage snapshot
+
+on:
+  schedule:
+    - cron: "17 * * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency: usage-snapshot
+
+jobs:
+  snapshot:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: stats
+
+      - name: Record the release download counters
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
+        run: |
+          set -euo pipefail
+          now=$(date -u +%Y-%m-%dT%H:%M:%SZ)
+          gh api "repos/$REPO/releases?per_page=100" --paginate | jq -s -c --arg t "$now" '
+            [.[][]] as $rels
+            | def kind(n): if (n | test("^(CleanAir|Overcut)-.*\.exe$")) then "exe"
+                           elif (n | test("\.zip$")) then "zip"
+                           elif (n == "latest.json" or n == "beta.json") then "feed"
+                           else (n | sub("\.txt$"; "")) end;
+            { t: $t,
+              k: ([$rels[].assets[] | { k: kind(.name), c: .download_count }] | group_by(.k) | map({ (.[0].k): (map(.c) | add) }) | add // {}),
+              v: ([$rels[] | { tag: .tag_name,
+                                a: ([.assets[] | select(.name | test("^(install|day|week|month|ping|live)\.txt$")) | { (.name | sub("\.txt$"; "")): .download_count }] | add) }
+                   | select(.a != null) | { (.tag): .a }] | add // {}) }' > now.json
+          cat now.json >> hourly.jsonl
+          tail -n 336 hourly.jsonl > hourly.tmp && mv hourly.tmp hourly.jsonl   # the last 14 days
+          last=$(tail -n 1 daily.jsonl 2>/dev/null | jq -r '.t[0:10]' 2>/dev/null || true)
+          if [ "$last" != "${now:0:10}" ]; then cat now.json >> daily.jsonl; fi  # first snapshot of each UTC day, kept forever
+          rm now.json
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add hourly.jsonl daily.jsonl
+          git commit -q -m "Usage snapshot $now" || exit 0
+          git push -q origin HEAD:stats
