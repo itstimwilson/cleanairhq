@@ -1,11 +1,5 @@
 <p align="center">
-  <img src="docs/images/icon.png" width="112" alt="Clean Air icon">
-</p>
-
-<h1 align="center">Clean Air</h1>
-
-<p align="center">
-  <b>Every iRacing overlay you need, in one free app.</b>
+  <img src="docs/images/banner.png" alt="Clean Air: every iRacing overlay you need, in one free app. 18 widgets, Pit Wall, Windows">
 </p>
 
 <p align="center">
