@@ -7,6 +7,8 @@
   &nbsp;
   <img src="https://img.shields.io/badge/Windows%2010%20%2F%2011-64--bit-2b2f36?style=for-the-badge" alt="Windows 10 / 11, 64-bit">
   &nbsp;
+  <img src="https://img.shields.io/badge/status-beta-ffc82e?style=for-the-badge" alt="In beta until 1.0">
+  &nbsp;
   <img src="https://img.shields.io/badge/price-free-2b2f36?style=for-the-badge" alt="Free">
   &nbsp;
   <a href="https://ko-fi.com/twilson"><img src="https://img.shields.io/badge/support-Ko--fi-ff5e6c?style=for-the-badge&logo=kofi&logoColor=white" alt="Support Clean Air on Ko-fi"></a>
@@ -26,6 +28,7 @@ the best ideas from the people who race with it.
 - **18 widgets, nothing locked.** No paid tier, no account, no ads.
 - **Light.** A native Windows app, under 1% of your CPU with every widget on.
 - **Read-only.** It reads iRacing's telemetry and never writes to the sim, your files or your hardware.
+- **In beta until 1.0.** New versions come often, and ideas from the Discord shape what comes next.
 
 **Quick start:** [download the latest release](https://github.com/itstimwilson/cleanairhq/releases/latest),
 run it, and set iRacing to **borderless or windowed** (overlays can't show over exclusive
