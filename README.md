@@ -1,10 +1,10 @@
 <p align="center">
-  <img src="docs/images/banner.png" alt="Clean Air: every iRacing overlay you need, in one free app. 18 widgets, Pit Wall, Windows">
+  <img src="docs/images/banner.png" alt="Clean Air: every sim racing overlay you need, in one free app. 26 widgets, Pit Wall, Windows">
 </p>
 
 <h1 align="center">Clean Air</h1>
 
-<p align="center"><b>Every iRacing overlay you need, in one free app.</b></p>
+<p align="center"><b>Every sim racing overlay you need, in one free app.</b></p>
 
 <p align="center">
   <a href="https://github.com/itstimwilson/cleanairhq/releases/latest"><img src="https://img.shields.io/github/v/release/itstimwilson/cleanairhq?label=download&style=for-the-badge&color=3b9eff" alt="Download the latest release"></a>
@@ -27,9 +27,9 @@ subscription, and running several overlays cost frames. So it's one app, and all
 It's a one-person project: I build it on my own, and it grows with what I want in my own rig and
 the best ideas from the people who race with it.
 
-- **18 widgets, nothing locked.** No paid tier, no account, no ads.
+- **26 widgets, nothing locked.** No paid tier, no account, no ads.
 - **Light.** A native Windows app, under 1% of your CPU with every widget on.
-- **Read-only.** It reads iRacing's telemetry and never writes to the sim, your files or your hardware.
+- **Read-only.** It reads your sim's telemetry and never writes to the game, your files or your hardware.
 
 ---
 
@@ -44,7 +44,7 @@ Clean Air is in beta until 1.0. It updates itself, so fixes land as soon as they
    [latest.json](https://github.com/itstimwilson/cleanairhq/releases/latest/download/latest.json).
 3. Click **Install**. It installs for your Windows account only, no admin rights needed.
 
-**Run iRacing in borderless or windowed mode.** Overlays can't show over exclusive fullscreen.
+**Run your sim in borderless or windowed mode.** Overlays can't show over exclusive fullscreen.
 
 **Updates** are offered in the app with an **Update now** button, never while you're on track.
 Your settings in `%APPDATA%\CleanAir` are never touched.
@@ -75,8 +75,8 @@ the car, or only in races.
 
 <img src="docs/images/live-feed.jpg" alt="The Live Feed on the Pit Wall: the iRacing picture from the cockpit at Road Atlanta, with weather, fuel, inputs, tyres and the lap log below it">
 
-Your iRacing picture in the middle of the Pit Wall, with your widgets around it. Fit it whole,
-fill the tile, or crop it to any shape to cut out iRacing's on-screen boxes. It's off until you
+Your game's picture in the middle of the Pit Wall, with your widgets around it. Fit it whole,
+fill the tile, or crop it to any shape to cut out the game's on-screen boxes. It's off until you
 add it, runs at 30 frames a second unless you raise it, and pauses whenever nothing can see it.
 
 ### Widgets in OBS
@@ -98,15 +98,16 @@ A Pit Wall widget, in early testing: the lap you're driving, drawn where you dro
 throttle, red on brake, amber with both, blue where ABS worked and violet where the car slid.
 Zoomed out it shows the whole track. Close up it turns with the car, and at each corner shows
 where you braked and how fast you were going, your slowest point with speed and gear, and where
-you got back on the throttle. iRacing only.
+you got back on the throttle. In iRacing, Le Mans Ultimate and Assetto Corsa EVO.
 
 ---
 
 ## The widgets
 
-All 18: **Relative**, **Standings**, **Spotter**, **Fuel**, **Track map**, **Delta**,
+All 26: **Relative**, **Standings**, **Spotter**, **Fuel**, **Track map**, **Delta**,
 **Inputs**, **Shift lights**, **Lap timing**, **Lap log**, **Tyres**, **Pit helper**,
-**Traffic**, **Session**, **Flags**, **Weather**, **Dash** and **G-force**.
+**Traffic**, **Session**, **Flags**, **Weather**, **Dash**, **G-force**, **Splits**, **Stage profile**,
+**Suspension**, **Car attitude**, **Wheelspin**, **Brake temps**, **Damage** and the **Lap Map**.
 
 Every widget can be moved, resized, scaled from 65% to 200%, and given its own opacity and
 show/hide rules.
@@ -132,7 +133,7 @@ The whole field, class by class, with your class first.
 ### Spotter
 <img src="docs/images/options-spotter.png" width="720" alt="Five spotter indicator styles: pill, bar, chevrons, bracket and glow">
 
-Lights up on the side where a car is alongside, from the same signal as iRacing's own spotter.
+Lights up on the side where a car is alongside, from the same signal as the game's own spotter.
 Amber for one car, red for two-wide. Five styles, with the size, position, colours and fade up to you.
 
 ### Fuel
@@ -169,6 +170,20 @@ About 400 layouts are built in, so the map is there from the first second; recor
 | | **Weather**: air and track temperature, rain and wind. |
 | | **Dash**: a compact dash of the numbers you pick. |
 | | **G-force**: cornering and braking force, with a short trail. |
+| | **Splits**: split times against your best, sector by sector, or evenly along a rally stage. |
+
+### Chassis and stages
+
+| | |
+|---|---|
+| | **Suspension**: travel at each corner, and air time over jumps. |
+| | **Car attitude**: pitch and roll, drawn as the car from the side and from behind. |
+| | **Wheelspin**: spin and lock-ups at each wheel. |
+| | **Brake temps**: each corner's brake temperature, from cold to fading. |
+| | **Damage**: body and suspension damage, part by part. |
+| | **Stage profile**: the stage's climbs and drops, with you on it and the climb left. |
+
+Each widget's page in the app shows which sims it works in.
 
 ---
 
@@ -206,7 +221,7 @@ profile is always the way you left it.
 - **Show only when you want:** only in the car, hide in the garage and replays, or always.
 - **Hotkeys** for edit mode, hiding everything, and any single widget.
 - **Share** a profile or theme, or back up everything in one file.
-- **Demo mode**, so you can set it all up with iRacing closed.
+- **Demo mode**, so you can set it all up with your sim closed.
 
 ---
 
@@ -249,14 +264,15 @@ Capture leaves Clean Air out, and a Window Capture of the Pit Wall comes out bla
 **The Live Feed looks washed out or too dark.** Check your TV's HDMI range: set the TV and the
 graphics driver both to Full, or both to Limited.
 
-**Does it work with other sims?** iRacing only. Le Mans Ultimate is next on the
-[roadmap](ROADMAP.md).
+**Which sims does it work with?** iRacing, Le Mans Ultimate, Assetto Corsa EVO and Assetto
+Corsa Rally. Clean Air finds the one you're running by itself. iRacing has every widget; the
+other three are in early testing, and the [roadmap](ROADMAP.md) says what's next.
 
 **Can I run it alongside SimHub or other overlays?** Yes. It only reads telemetry, so it doesn't
 get in their way.
 
-**Will it get me in trouble with iRacing?** No. It only reads the telemetry iRacing publishes
-for apps like this.
+**Will it get me in trouble with my sim?** No. It only reads the telemetry each sim shares for
+apps like this.
 
 **Does it send anything online?** Two things, and you can turn off both on the **About &
 updates** page: the update check when the app starts, and an anonymous usage count. The count
@@ -275,7 +291,7 @@ Discord and I'll fix it. The log in `%APPDATA%\CleanAir\logs` helps a lot.
 
 Clean Air is free and will stay that way. It's built by one person, in my own time: every widget,
 every release and every fix. If it helps your racing, a coffee on [Ko-fi](https://ko-fi.com/twilson)
-pays for the time that goes into new widgets, new sims and keeping up with iRacing.
+pays for the time that goes into new widgets, new sims and keeping up with every sim.
 
 Not a tipper? Join the [Discord](https://discord.gg/eCnqstVmHq): it's where you get help, ask for
 features and vote on what comes next. Tell me what you want in your setup and report what breaks.
@@ -297,4 +313,5 @@ Clean Air is free to use and to share. The source code isn't public.
 - Full notices are in `THIRD-PARTY-NOTICES.txt`, in every download.
 
 <sub>Clean Air is an independent project. It is not made by, endorsed by or affiliated with
-iRacing.com Motorsport Simulations. iRacing is a trademark of its owner.</sub>
+iRacing.com Motorsport Simulations, Motorsport Games, Studio 397 or Kunos Simulazioni. iRacing, Le Mans
+Ultimate and Assetto Corsa are trademarks of their owners.</sub>
