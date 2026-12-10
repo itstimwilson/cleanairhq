@@ -175,7 +175,7 @@ About 400 layouts are built in, so the map is there from the first second; recor
 ## Make it yours
 
 <p align="center">
-  <img src="docs/images/app-tour.gif" alt="A quick look around the Clean Air app: the widgets, the Relative, Standings and Track Map settings with live previews, the Layout page, the Pit Wall, themes and profiles">
+  <img src="docs/images/app-tour.gif" alt="A quick look around the Clean Air app: the widgets, the Relative, Standings and Track Map settings with live previews, the Layout page, the Pit Wall, the OBS page, themes and profiles">
 </p>
 
 **17 themes**, each with its own colours, fonts and panel style, and all of it adjustable.
