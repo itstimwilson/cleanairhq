@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="docs/images/banner.png" alt="Clean Air: every sim racing overlay you need, in one free app. 26 widgets, Pit Wall, Windows">
+  <img src="docs/images/banner.png" alt="Clean Air: every sim racing overlay you need, in one free app. Widgets, Pit Wall, Windows">
 </p>
 
 <h1 align="center">Clean Air</h1>
@@ -27,7 +27,7 @@ subscription, and running several overlays cost frames. So it's one app, and all
 It's a one-person project: I build it on my own, and it grows with what I want in my own rig and
 the best ideas from the people who race with it.
 
-- **26 widgets, nothing locked.** No paid tier, no account, no ads.
+- **29 widgets, nothing locked.** No paid tier, no account, no ads.
 - **Light.** A native Windows app, under 1% of your CPU with every widget on.
 - **Read-only.** It reads your sim's telemetry and never writes to the game, your files or your hardware.
 
@@ -56,6 +56,20 @@ keeps your settings, layouts and profiles.
 
 Questions or ideas? **[Join the Discord](https://discord.gg/eCnqstVmHq)**: it's where new
 features get picked, and where you talk to me directly.
+
+---
+
+## Career
+
+<img src="docs/images/career.png" width="720" alt="The Career page: races, wins and average finish, licence cards with iRating and Safety Rating, and an iRating chart over four months">
+
+**In early testing.** Every session you drive is saved on your PC, and the Career page shows
+what it adds up to. In iRacing: your licences, iRating and Safety Rating over time, an estimate
+of each race's iRating change until iRacing's own number comes in, and SoF. In every sim: your
+results, best laps, the days you drove and every race with its field, your laps and what
+happened lap by lap. Races group by series and week in iRacing, and by track and car elsewhere.
+Past iRacing races can be read from its telemetry files. Nothing leaves your PC, and you can
+turn recording off on the General page.
 
 ---
 
@@ -104,10 +118,12 @@ you got back on the throttle. In iRacing, Le Mans Ultimate and Assetto Corsa EVO
 
 ## The widgets
 
-All 26: **Relative**, **Standings**, **Spotter**, **Fuel**, **Track map**, **Delta**,
-**Inputs**, **Shift lights**, **Lap timing**, **Lap log**, **Tyres**, **Pit helper**,
-**Traffic**, **Session**, **Flags**, **Weather**, **Dash**, **G-force**, **Splits**, **Stage profile**,
-**Suspension**, **Car attitude**, **Wheelspin**, **Brake temps**, **Damage** and the **Lap Map**.
+All 29: **Relative**, **Standings**, **Spotter**, **Fuel**, **Track map**, **Delta**,
+**Delta trace**, **Inputs**, **Shift lights**, **Lap timing**, **Lap log**, **Lap time spread**,
+**Tyres**, **Pit helper**, **Traffic**, **Session**, **Flags**, **Race events**, **Weather**, **Dash**,
+**G-force**, **Splits**, **Stage profile**, **Suspension**, **Car attitude**, **Wheelspin**,
+**Brake temps**, **Damage** and the **Lap Map**. Widgets marked *early testing* are new and still
+being tried out in real races.
 
 Every widget can be moved, resized, scaled from 65% to 200%, and given its own opacity and
 show/hide rules.
@@ -156,6 +172,14 @@ About 400 layouts are built in, so the map is there from the first second; recor
 | <img src="docs/images/widgets/delta.png" width="380" alt="Delta"> | **Delta**: live delta to your best, optimal or session-best lap, with sectors and gaps ahead and behind. |
 | <img src="docs/images/widgets/inputs.png" width="380" alt="Inputs"> | **Inputs**: pedal trace, gear, speed, an FFB meter to catch clipping, and steering. |
 | <img src="docs/images/options-shiftlights.png" width="380" alt="Shift lights"> | **Shift lights**: the car's own shift points or yours, in the shape and colours you like. |
+
+### New, in early testing
+
+| | |
+|---|---|
+| <img src="docs/images/widgets/deltatrace.png" width="380" alt="Delta trace"> | **Delta trace** *(early testing)*: your live delta across the lap, green where you're ahead and red where you're behind, with your last lap behind it and the corners numbered. |
+| <img src="docs/images/widgets/spread.png" width="380" alt="Lap time spread"> | **Lap time spread** *(early testing)*: your class laid out by lap time, with you, your friends and the fastest marked, and your gap to P1 pace. In iRacing and Le Mans Ultimate. |
+| <img src="docs/images/widgets/events.png" width="380" alt="Race events"> | **Race events** *(early testing)*: off-tracks, pit stops, passes and incidents as they happen, for you, your rivals or everyone. In iRacing, Le Mans Ultimate and AC EVO. |
 
 ### Everything else
 
@@ -242,9 +266,12 @@ the way Task Manager shows it.
 
 ## What's new
 
-**0.25: every widget in OBS.** Add any widget to OBS as a Browser Source, with a transparent
-background, looking exactly as it does over the game. Keep a widget on stream only if you like,
-and change it in Clean Air: OBS follows within a second. [How it works](#widgets-in-obs)
+**0.29: Career** *(early testing)*. Every session you drive is saved on your PC: your licences,
+iRating and Safety Rating over time, your results and best laps, and a Race events widget.
+[See it](#career)
+
+**0.28: pace** *(early testing)*. The Delta trace and Lap time spread widgets, with a key on each
+widget's page to reading it.
 
 Every release, and what changed in each, is on the
 [releases page](https://github.com/itstimwilson/cleanairhq/releases).
