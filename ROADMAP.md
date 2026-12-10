@@ -8,8 +8,8 @@ support buys the time to build it sooner.
 
 ## Next
 
-- **Pit Wall in OBS.** Add the Pit Wall, or single widgets, to OBS as their own sources, so
-  you don't have to capture a window.
+- **The whole Pit Wall in OBS.** Single widgets are in OBS from 0.25. Next, the whole Pit Wall
+  as one Browser Source, so you don't have to capture a screen.
 - **Any window as a Pit Wall tile.** Put another app's window in a tile, the way the Live Feed
   shows iRacing: stream chat, a camera, a timing page or a team app.
 

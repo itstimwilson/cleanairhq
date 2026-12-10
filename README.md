@@ -52,16 +52,41 @@ where new features get picked, and where you talk to me directly.
 
 ## What's new
 
+- **0.25: every widget in OBS.** Add any widget to OBS as a Browser Source, with a transparent
+  background, looking exactly as it does over the game. Keep a widget on stream only if you
+  like, and change it in Clean Air: OBS follows within a second. [How it works](#widgets-in-obs)
+- **0.24: the Lap Map (early testing).** Your lap drawn where you drove it on the Pit Wall:
+  throttle, brake, ABS and slides, fresh every lap. Close up it turns with the car and marks
+  every corner with your braking point, your slowest speed and gear, and where you got back on
+  the throttle. [See it](#lap-map)
 - **0.21:** you save your changes: a bar across the top shows what's unsaved, with Save, Save as
   new profile and Discard. The Pit Wall and the overlays are separate, each with its own widgets
   and settings. Gaps on the Relative and the Delta bar use iRacing's own timing.
 - **0.20:** the Live Feed keeps the picture on your graphics card and uses a tenth of the
   CPU it did. A− / A+ in edit mode change a widget's text size, not its box.
-- **0.19:** edit your layout right where it shows, with snapping, Undo and a widgets drawer, and
-  arrange the Pit Wall on the Pit Wall itself.
-- **0.18:** a **Preview widgets** switch shows your whole setup without driving out.
 
 Every release is on the [releases page](https://github.com/itstimwilson/cleanairhq/releases).
+
+### Widgets in OBS
+
+<img src="docs/images/obs.png" alt="The OBS page in Clean Air: browser sources switched on, sharpness, frames a second, and every widget's address with its size and a Copy button">
+
+Switch on **OBS** in Clean Air and every widget gets its own address on your PC. In OBS, add a
+**Browser Source**, paste the address and set the size shown next to it. The widget keeps its
+own settings, size and theme, and its background stays transparent. It's drawn only while OBS
+shows it and only when what it shows changes, up to 60 frames a second, and **2× sharpness**
+keeps text crisp on a 1440p or 4K stream. A widget doesn't have to be on your screen to be on
+stream.
+
+### Lap Map
+
+<img src="docs/images/lap-map.png" width="520" alt="The Lap Map close up at Spa's Bruxelles: the path in red, amber and green on the track, a red brake line, the slowest point at 69 km/h in 2nd, a green throttle line and blue ABS stripes">
+
+A Pit Wall widget, in early testing: the lap you're driving, drawn where you drove it. Green on
+throttle, red on brake, amber with both, blue where ABS worked and violet where the car slid.
+Zoomed out it shows the whole track. Close up it turns with the car, and at each corner shows
+where you braked and how fast you were going, your slowest point with speed and gear, and where
+you got back on the throttle. iRacing only.
 
 ### Pit Wall
 
@@ -232,9 +257,9 @@ best suggestions from the [Discord](https://discord.gg/eCnqstVmHq).
 
 **Does it work in VR?** No. The widgets, Pit Wall and Live Feed are for your monitors.
 
-**Can I stream it in OBS?** Use a Display Capture, for the overlays and for the Pit Wall. Game
-Capture leaves Clean Air out, and a Window Capture of the Pit Wall comes out black. A proper OBS
-source is on the [roadmap](ROADMAP.md).
+**Can I stream it in OBS?** Yes. Add any widget as a Browser Source from the OBS page in Clean
+Air: see [Widgets in OBS](#widgets-in-obs). For the whole Pit Wall, use a Display Capture: Game
+Capture leaves Clean Air out, and a Window Capture of the Pit Wall comes out black.
 
 **The Live Feed looks washed out or too dark.** Check your TV's HDMI range: set the TV and the
 graphics driver both to Full, or both to Limited.
