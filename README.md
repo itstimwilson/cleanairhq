@@ -1,29 +1,21 @@
-> [!WARNING]
-> **Clean Air is in beta until 1.0.** Things can break, and fixes come often: the app updates itself,
-> so you get them as soon as they're out. If something breaks, tell me on the
-> [Discord](https://discord.gg/eCnqstVmHq) and I'll fix it.
-
-> [!NOTE]
-> **I'm one developer, building Clean Air in my free time for the sim racing community.** It's free
-> and always will be. If it adds something to your racing, any support on
-> **[Ko-fi](https://ko-fi.com/twilson)** is appreciated dearly.
-
 <p align="center">
   <img src="docs/images/banner.png" alt="Clean Air: every iRacing overlay you need, in one free app. 18 widgets, Pit Wall, Windows">
 </p>
+
+<h1 align="center">Clean Air</h1>
+
+<p align="center"><b>Every iRacing overlay you need, in one free app.</b></p>
 
 <p align="center">
   <a href="https://github.com/itstimwilson/cleanairhq/releases/latest"><img src="https://img.shields.io/github/v/release/itstimwilson/cleanairhq?label=download&style=for-the-badge&color=3b9eff" alt="Download the latest release"></a>
   &nbsp;
   <img src="https://img.shields.io/badge/Windows%2010%20%2F%2011-64--bit-2b2f36?style=for-the-badge" alt="Windows 10 / 11, 64-bit">
   &nbsp;
-  <img src="https://img.shields.io/badge/status-beta-ffc82e?style=for-the-badge" alt="In beta until 1.0">
-  &nbsp;
   <img src="https://img.shields.io/badge/price-free-2b2f36?style=for-the-badge" alt="Free">
   &nbsp;
-  <a href="https://ko-fi.com/twilson"><img src="https://img.shields.io/badge/support-Ko--fi-ff5e6c?style=for-the-badge&logo=kofi&logoColor=white" alt="Support Clean Air on Ko-fi"></a>
-  &nbsp;
   <a href="https://discord.gg/eCnqstVmHq"><img src="https://img.shields.io/badge/chat-Discord-5865f2?style=for-the-badge&logo=discord&logoColor=white" alt="Join the Clean Air Discord"></a>
+  &nbsp;
+  <a href="https://ko-fi.com/twilson"><img src="https://img.shields.io/badge/support-Ko--fi-ff5e6c?style=for-the-badge&logo=kofi&logoColor=white" alt="Support Clean Air on Ko-fi"></a>
 </p>
 
 <p align="center">
@@ -39,33 +31,53 @@ the best ideas from the people who race with it.
 - **Light.** A native Windows app, under 1% of your CPU with every widget on.
 - **Read-only.** It reads iRacing's telemetry and never writes to the sim, your files or your hardware.
 
-**Quick start:** [download the latest release](https://github.com/itstimwilson/cleanairhq/releases/latest),
-run it, and set iRacing to **borderless or windowed** (overlays can't show over exclusive
-fullscreen). Questions or ideas? **[Join the Discord](https://discord.gg/eCnqstVmHq)**: it's
-where new features get picked, and where you talk to me directly.
+---
 
-<p align="center">
-  <img src="docs/images/app-tour.gif" alt="A quick look around the Clean Air app: the widgets, the Relative, Standings and Track Map settings with live previews, the Layout page, the Pit Wall, themes and profiles">
-</p>
+## Install
+
+Clean Air is in beta until 1.0. It updates itself, so fixes land as soon as they're out.
+
+1. **[Download the latest release](https://github.com/itstimwilson/cleanairhq/releases/latest)**: `CleanAir-x.y.z.exe`, or the `.zip`.
+2. Run it. If Windows shows *"Windows protected your PC"*, click **More info → Run anyway**.
+   Releases aren't code-signed. To check your download is the real one, run
+   `Get-FileHash .\CleanAir-x.y.z.exe` in PowerShell and compare it with the `sha256` in
+   [latest.json](https://github.com/itstimwilson/cleanairhq/releases/latest/download/latest.json).
+3. Click **Install**. It installs for your Windows account only, no admin rights needed.
+
+**Run iRacing in borderless or windowed mode.** Overlays can't show over exclusive fullscreen.
+
+**Updates** are offered in the app with an **Update now** button, never while you're on track.
+Your settings in `%APPDATA%\CleanAir` are never touched.
+
+**Coming from Overcut or iRacing Overlay?** Same app, renamed. Installing replaces the old one and
+keeps your settings, layouts and profiles.
+
+**Uninstall** from Windows Settings → Apps → Installed apps → Clean Air.
+
+Questions or ideas? **[Join the Discord](https://discord.gg/eCnqstVmHq)**: it's where new
+features get picked, and where you talk to me directly.
 
 ---
 
-## What's new
+## Pit Wall, Live Feed, OBS and the Lap Map
 
-- **0.25: every widget in OBS.** Add any widget to OBS as a Browser Source, with a transparent
-  background, looking exactly as it does over the game. Keep a widget on stream only if you
-  like, and change it in Clean Air: OBS follows within a second. [How it works](#widgets-in-obs)
-- **0.24: the Lap Map (early testing).** Your lap drawn where you drove it on the Pit Wall:
-  throttle, brake, ABS and slides, fresh every lap. Close up it turns with the car and marks
-  every corner with your braking point, your slowest speed and gear, and where you got back on
-  the throttle. [See it](#lap-map)
-- **0.21:** you save your changes: a bar across the top shows what's unsaved, with Save, Save as
-  new profile and Discard. The Pit Wall and the overlays are separate, each with its own widgets
-  and settings. Gaps on the Relative and the Delta bar use iRacing's own timing.
-- **0.20:** the Live Feed keeps the picture on your graphics card and uses a tenth of the
-  CPU it did. A− / A+ in edit mode change a widget's text size, not its box.
+### Pit Wall
 
-Every release is on the [releases page](https://github.com/itstimwilson/cleanairhq/releases).
+<img src="docs/images/pit-wall.png" alt="The Pit Wall on a 4K TV during qualifying at Road Atlanta: the live iRacing picture with standings, track map, weather, fuel, tyres and the lap log around it">
+
+A second window with its own widgets, layout and settings, for a spectator TV, a spare monitor
+or a team screen. It's set up on its own page and never changes the overlays over your game.
+Full screen on any display, or in a window. Pick a ready-made layout or make your own: make
+any widget bigger and the rest flow around it. It can show always, in a session, only in
+the car, or only in races.
+
+### Live Feed
+
+<img src="docs/images/live-feed.jpg" alt="The Live Feed on the Pit Wall: the iRacing picture from the cockpit at Road Atlanta, with weather, fuel, inputs, tyres and the lap log below it">
+
+Your iRacing picture in the middle of the Pit Wall, with your widgets around it. Fit it whole,
+fill the tile, or crop it to any shape to cut out iRacing's on-screen boxes. It's off until you
+add it, runs at 30 frames a second unless you raise it, and pauses whenever nothing can see it.
 
 ### Widgets in OBS
 
@@ -88,25 +100,13 @@ Zoomed out it shows the whole track. Close up it turns with the car, and at each
 where you braked and how fast you were going, your slowest point with speed and gear, and where
 you got back on the throttle. iRacing only.
 
-### Pit Wall
-
-<img src="docs/images/pit-wall.png" alt="The Pit Wall on a 4K TV during qualifying at Road Atlanta: the live iRacing picture with standings, track map, weather, fuel, tyres and the lap log around it">
-
-A second window with its own widgets, layout and settings, for a spectator TV, a spare monitor
-or a team screen. It's set up on its own page and never changes the overlays over your game.
-Full screen on any display, or in a window. Pick a ready-made layout or make your own: make
-any widget bigger and the rest flow around it. It can show always, in a session, only in
-the car, or only in races.
-
-### Live Feed
-
-Your iRacing picture in the middle of the Pit Wall, with your widgets around it. Fit it whole,
-fill the tile, or crop it to any shape to cut out iRacing's on-screen boxes. It's off until you
-add it, runs at 30 frames a second unless you raise it, and pauses whenever nothing can see it.
-
 ---
 
 ## The widgets
+
+All 18: **Relative**, **Standings**, **Spotter**, **Fuel**, **Track map**, **Delta**,
+**Inputs**, **Shift lights**, **Lap timing**, **Lap log**, **Tyres**, **Pit helper**,
+**Traffic**, **Session**, **Flags**, **Weather**, **Dash** and **G-force**.
 
 Every widget can be moved, resized, scaled from 65% to 200%, and given its own opacity and
 show/hide rules.
@@ -164,11 +164,19 @@ About 400 layouts are built in, so the map is there from the first second; recor
 | <img src="docs/images/widgets/tires.png" width="320" alt="Tyres"> | **Tyres**: temperatures, pressures and wear per corner. |
 | <img src="docs/images/widgets/pit.png" width="320" alt="Pit helper"> | **Pit helper**: the speed limit and your pit service as you come in. |
 | <img src="docs/images/widgets/traffic.png" width="320" alt="Traffic"> | **Traffic**: a faster class closing from behind, or a slower one you're about to catch. |
-| <img src="docs/images/widgets/session.png" width="320" alt="Session"> | **Session**, **flags**, **weather**, **dash** and **G-force**. |
+| <img src="docs/images/widgets/session.png" width="320" alt="Session"> | **Session**: time left, your place, incidents and SoF in one strip. |
+| | **Flags**: the flag that's out right now, big and clear. |
+| | **Weather**: air and track temperature, rain and wind. |
+| | **Dash**: a compact dash of the numbers you pick. |
+| | **G-force**: cornering and braking force, with a short trail. |
 
 ---
 
 ## Make it yours
+
+<p align="center">
+  <img src="docs/images/app-tour.gif" alt="A quick look around the Clean Air app: the widgets, the Relative, Standings and Track Map settings with live previews, the Layout page, the Pit Wall, themes and profiles">
+</p>
 
 **17 themes**, each with its own colours, fonts and panel style, and all of it adjustable.
 Any widget can wear a different theme from the rest.
@@ -204,10 +212,12 @@ profile is always the way you left it.
 
 ## Performance
 
-- **Every widget on:** 0.7–0.9% of your CPU.
-- **Plus the Pit Wall** full screen on a 4K TV with six widgets: 1.0–1.1%.
-- **Plus the Live Feed** at 30 frames a second: 0.2–0.25% more and 120 MB of memory, down
-  from 2.4% and 350 MB before 0.20. Higher frame rates cost more.
+Each figure is Clean Air's total share of your CPU:
+
+- **Every widget on:** 0.7–0.9%.
+- **Every widget, plus the Pit Wall** full screen on a 4K TV with six widgets: 1.0–1.1%.
+- **All of that, plus the Live Feed** at 30 frames a second: 1.2–1.35%, and 120 MB more memory.
+  Before 0.20 the Live Feed alone took 2.4% and 350 MB. Higher frame rates cost more.
 
 The **Performance** page shows the widgets and the Live Feed apart, so you can see the cost on
 your own PC. Measured on a Ryzen 7 9800X3D with the demo race, as a share of the whole processor
@@ -215,45 +225,20 @@ the way Task Manager shows it.
 
 ---
 
-## Install
+## What's new
 
-1. **[Download the latest release](https://github.com/itstimwilson/cleanairhq/releases/latest)**: `CleanAir-x.y.z.exe`, or the `.zip`.
-2. Run it. If Windows shows *"Windows protected your PC"*, click **More info → Run anyway**.
-   Releases aren't code-signed. To check your download is the real one, run
-   `Get-FileHash .\CleanAir-x.y.z.exe` in PowerShell and compare it with the `sha256` in
-   [latest.json](https://github.com/itstimwilson/cleanairhq/releases/latest/download/latest.json).
-3. Click **Install**. It installs for your Windows account only, no admin rights needed.
+**0.25: every widget in OBS.** Add any widget to OBS as a Browser Source, with a transparent
+background, looking exactly as it does over the game. Keep a widget on stream only if you like,
+and change it in Clean Air: OBS follows within a second. [How it works](#widgets-in-obs)
 
-**Run iRacing in borderless or windowed mode.** Overlays can't show over exclusive fullscreen.
-
-**Updates** are offered in the app with an **Update now** button, never while you're on track.
-Your settings in `%APPDATA%\CleanAir` are never touched.
-
-**Coming from Overcut or iRacing Overlay?** Same app, renamed. Installing replaces the old one and
-keeps your settings, layouts and profiles.
-
-**Uninstall** from Windows Settings → Apps → Installed apps → Clean Air.
-
----
-
-## Privacy
-
-Clean Air goes online for two things, and you can turn off both on the **About & updates** page:
-
-- **The update check**, when the app starts.
-- **An anonymous usage count**, on by default. Now and then it downloads a tiny file from its own
-  GitHub releases, and GitHub's download count tells me how many people use it. No ID, no name,
-  nothing about your sessions. GitHub sees your IP address like any download; I only see totals.
+Every release, and what changed in each, is on the
+[releases page](https://github.com/itstimwilson/cleanairhq/releases).
 
 ---
 
 ## FAQ
 
-**Is it really free?** Yes, and it will stay that way. Clean Air is built by one person, and
-[Ko-fi](https://ko-fi.com/twilson) support is what keeps it free.
-
-**Who makes it?** Just me, Tim. I race with it, add what I want in my own setup, and build the
-best suggestions from the [Discord](https://discord.gg/eCnqstVmHq).
+**Is it really free?** Yes, and it will stay that way.
 
 **Does it work in VR?** No. The widgets, Pit Wall and Live Feed are for your monitors.
 
@@ -273,32 +258,28 @@ get in their way.
 **Will it get me in trouble with iRacing?** No. It only reads the telemetry iRacing publishes
 for apps like this.
 
+**Does it send anything online?** Two things, and you can turn off both on the **About &
+updates** page: the update check when the app starts, and an anonymous usage count. The count
+downloads a tiny file from Clean Air's GitHub releases now and then, and GitHub's download count
+tells me how many people use it. No ID, no name, nothing about your sessions.
+
 **My track map looks a bit off.** Drive one clean lap: Clean Air checks the built-in map against
 your line and switches to yours if they disagree. For an exact map, record a few laps with Alt+L.
 
-**Why can't I see other cars?** There are none in a solo Test Drive. Join a practice or race session.
-
-**What's coming next?** See the [roadmap](ROADMAP.md).
-
-**Bug or idea?** [Open an issue](https://github.com/itstimwilson/cleanairhq/issues) or say so on [Discord](https://discord.gg/eCnqstVmHq). The
-log in `%APPDATA%\CleanAir\logs` helps a lot.
+**Bug or idea?** [Open an issue](https://github.com/itstimwilson/cleanairhq/issues) or tell me on
+Discord and I'll fix it. The log in `%APPDATA%\CleanAir\logs` helps a lot.
 
 ---
 
 ## Support Clean Air
 
 Clean Air is free and will stay that way. It's built by one person, in my own time: every widget,
-every release and every fix. If it helps your racing, a coffee on Ko-fi pays for the time that goes
-into new widgets, new sims and keeping up with iRacing.
+every release and every fix. If it helps your racing, a coffee on [Ko-fi](https://ko-fi.com/twilson)
+pays for the time that goes into new widgets, new sims and keeping up with iRacing.
 
-Not a tipper? Join the [Discord](https://discord.gg/eCnqstVmHq). Tell me what you want in your
-setup, report what breaks, and help pick what comes next. That helps just as much.
-
-<p>
-  <a href="https://ko-fi.com/twilson"><img src="https://img.shields.io/badge/support%20Clean%20Air-Ko--fi-ff5e6c?style=for-the-badge&logo=kofi&logoColor=white" alt="Support Clean Air on Ko-fi"></a>
-  &nbsp;
-  <a href="https://discord.gg/eCnqstVmHq"><img src="https://img.shields.io/badge/join%20the-Discord-5865f2?style=for-the-badge&logo=discord&logoColor=white" alt="Join the Clean Air Discord"></a>
-</p>
+Not a tipper? Join the [Discord](https://discord.gg/eCnqstVmHq): it's where you get help, ask for
+features and vote on what comes next. Tell me what you want in your setup and report what breaks.
+That helps just as much.
 
 ---
 
