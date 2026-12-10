@@ -1,3 +1,13 @@
+> [!WARNING]
+> **Clean Air is in beta until 1.0.** Things can break, and fixes come often: the app updates itself,
+> so you get them as soon as they're out. If something breaks, tell me on the
+> [Discord](https://discord.gg/eCnqstVmHq) and I'll fix it.
+
+> [!NOTE]
+> **I'm one developer, building Clean Air in my free time for the sim racing community.** It's free
+> and always will be. If it adds something to your racing, any support on
+> **[Ko-fi](https://ko-fi.com/twilson)** is appreciated dearly.
+
 <p align="center">
   <img src="docs/images/banner.png" alt="Clean Air: every iRacing overlay you need, in one free app. 18 widgets, Pit Wall, Windows">
 </p>
@@ -28,7 +38,6 @@ the best ideas from the people who race with it.
 - **18 widgets, nothing locked.** No paid tier, no account, no ads.
 - **Light.** A native Windows app, under 1% of your CPU with every widget on.
 - **Read-only.** It reads iRacing's telemetry and never writes to the sim, your files or your hardware.
-- **In beta until 1.0.** New versions come often, and ideas from the Discord shape what comes next.
 
 **Quick start:** [download the latest release](https://github.com/itstimwilson/cleanairhq/releases/latest),
 run it, and set iRacing to **borderless or windowed** (overlays can't show over exclusive
