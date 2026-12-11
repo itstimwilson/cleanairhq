@@ -15,6 +15,14 @@ support buys the time to build it sooner.
 
 ## Later
 
+- **A driving coach.** Your braking and turn-in points from your best lap on the track map, and the
+  crew chief telling you where the time is: "Brake a bit later into five, that's two tenths."
+  After each session, the three corners worth working on.
+- **Pit stop predictor.** Where you'd rejoin if you boxed this lap, on the Relative and the Pit Wall:
+  "P seven, behind Miller, in traffic." A call when the car ahead pits to undercut you.
+- **Race debrief.** After every race: a lap chart, your pace in each stint against the cars around
+  you, your incidents and battles, saved as an image to share.
+- **Ask the crew chief.** Hold a button and ask "Gap behind?" or "How's fuel?", and he answers.
 - **More sims.** Le Mans Ultimate, Assetto Corsa EVO and Assetto Corsa Rally out of early
   testing, then more games.
 - **Endurance tools.** A stint and fuel planner, and driver swaps.
