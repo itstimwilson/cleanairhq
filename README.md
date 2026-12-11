@@ -273,8 +273,9 @@ the way Task Manager shows it.
 
 ## What's new
 
-**0.33.1.** The Timing Tower can fill the height of its box, so the Endurance and League
-broadcast templates run the standings down the whole left side.
+**0.33.2: race in clean air.** The voice on the radio is now your race engineer and spotter, and
+the Timing Tower can fill the height of its box, so the Endurance and League broadcast templates
+run the standings down the whole left side.
 
 **0.33: every corner, more maps.** Turn numbers the way the circuits number them at 27 road
 courses, corner names at 96 more layouts, built-in maps for 10 Assetto Corsa EVO tracks and for
