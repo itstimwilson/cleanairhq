@@ -27,7 +27,7 @@ subscription, and running several overlays cost frames. So it's one app, and all
 It's a one-person project: I build it on my own, and it grows with what I want in my own rig and
 the best ideas from the people who race with it.
 
-- **29 widgets, nothing locked.** No paid tier, no account, no ads.
+- **32 widgets, nothing locked.** No paid tier, no account, no ads.
 - **Light.** A native Windows app, under 1% of your CPU with every widget on.
 - **Read-only.** It reads your sim's telemetry and never writes to the game, your files or your hardware.
 
@@ -118,9 +118,9 @@ you got back on the throttle. In iRacing, Le Mans Ultimate and Assetto Corsa EVO
 
 ## The widgets
 
-All 29: **Relative**, **Standings**, **Spotter**, **Fuel**, **Track map**, **Delta**,
+All 32: **Relative**, **Standings**, **Standings strip**, **Spotter**, **Radar**, **Fuel**, **Track map**, **Delta**,
 **Delta trace**, **Inputs**, **Shift lights**, **Lap timing**, **Lap log**, **Lap time spread**,
-**Tyres**, **Pit helper**, **Traffic**, **Session**, **Flags**, **Race events**, **Weather**, **Dash**,
+**Tyres**, **Pit helper**, **Traffic**, **Faster classes**, **Session**, **Flags**, **Race events**, **Weather**, **Dash**,
 **G-force**, **Splits**, **Stage profile**, **Suspension**, **Car attitude**, **Wheelspin**,
 **Brake temps**, **Damage** and the **Lap Map**. Widgets marked *early testing* are new and still
 being tried out in real races.
@@ -177,6 +177,9 @@ About 400 layouts are built in, so the map is there from the first second; recor
 
 | | |
 |---|---|
+| <img src="docs/images/widgets/radar.png" width="380" alt="Radar"> | **Radar** *(early testing)*: the cars around you from above, the ones alongside marked. The Spotter also gets blind-spot bars that fill as a car comes alongside. In iRacing and Le Mans Ultimate. |
+| <img src="docs/images/widgets/closing.png" width="380" alt="Faster classes"> | **Faster classes** *(early testing)*: in multiclass races, the faster cars catching you, the seconds until they reach you and the corner where they will. In iRacing and Le Mans Ultimate. |
+| <img src="docs/images/widgets/ticker.png" width="380" alt="Standings strip"> | **Standings strip** *(early testing)*: the standings in one line across your screen, around you or the whole field, for streams and ultrawide screens. |
 | <img src="docs/images/widgets/deltatrace.png" width="380" alt="Delta trace"> | **Delta trace** *(early testing)*: your live delta across the lap, green where you're ahead and red where you're behind, with your last lap behind it and the corners numbered. |
 | <img src="docs/images/widgets/spread.png" width="380" alt="Lap time spread"> | **Lap time spread** *(early testing)*: your class laid out by lap time, with you, your friends and the fastest marked, and your gap to P1 pace. In iRacing and Le Mans Ultimate. |
 | <img src="docs/images/widgets/events.png" width="380" alt="Race events"> | **Race events** *(early testing)*: off-tracks, pit stops, passes and incidents as they happen, for you, your rivals or everyone. In iRacing, Le Mans Ultimate and AC EVO. |
@@ -265,6 +268,8 @@ the way Task Manager shows it.
 ---
 
 ## What's new
+
+**0.30: awareness** *(early testing)*. The Radar, blind-spot bars on the Spotter, Faster classes and the Standings strip, plus an LED flag panel look, a fuel-saving line on Fuel and wind on the Track map.
 
 **0.29: Career** *(early testing)*. Every session you drive is saved on your PC: your licences,
 iRating and Safety Rating over time, your results and best laps, and a Race events widget.
