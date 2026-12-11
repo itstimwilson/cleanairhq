@@ -8,15 +8,9 @@ support buys the time to build it sooner.
 
 ## Next
 
-- **Risky driver warnings.** The Relative marks drivers with a low safety rating or a messy race so
-  far, and the spotter tells you when one is closing on you or you're catching one: "Car behind has
-  been off three times. Give him room."
-- **Track guides.** Corner names on the track map for the most-driven tracks, and the crew chief
-  calling them on your first laps, with a tip for each.
-- **Weather calls.** Rain arriving, the track drying, track temperature falling and grip changing,
-  called as it happens.
-- **Broadcast kit.** OBS sources for league streams: a timing tower, a battle box that appears when
-  two cars are close, a lower third for the car on camera, a pit ticker and a fastest-lap banner.
+- **Track guides on the radio.** The crew chief calling each corner by name on your first laps of
+  practice and qualifying, with a tip for each, and corner names at more tracks: Spa, the
+  Nürburgring, Le Mans, Bathurst, Road Atlanta and more.
 - **The whole Pit Wall in OBS.** Single widgets are in OBS from 0.25. Next, the whole Pit Wall
   as one Browser Source, so you don't have to capture a screen.
 - **Any window as a Pit Wall tile.** Put another app's window in a tile, the way the Live Feed

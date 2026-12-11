@@ -27,7 +27,7 @@ subscription, and running several overlays cost frames. So it's one app, and all
 It's a one-person project: I build it on my own, and it grows with what I want in my own rig and
 the best ideas from the people who race with it.
 
-- **32 widgets, nothing locked.** No paid tier, no account, no ads.
+- **36 widgets, nothing locked.** No paid tier, no account, no ads.
 - **Light.** A native Windows app, under 1% of your CPU with every widget on.
 - **Read-only.** It reads your sim's telemetry and never writes to the game, your files or your hardware.
 
@@ -73,7 +73,7 @@ turn recording off on the General page.
 
 ---
 
-## Pit Wall, Live Feed, OBS and the Lap Map
+## Pit Wall, Live Feed, OBS, Broadcast and the Lap Map
 
 ### Pit Wall
 
@@ -103,6 +103,23 @@ own settings, size and theme, and its background stays transparent. It's drawn o
 shows it and only when what it shows changes, up to 60 frames a second, and **2× sharpness**
 keeps text crisp on a 1440p or 4K stream. A widget doesn't have to be on your screen to be on
 stream.
+
+### Broadcast
+
+<img src="docs/images/broadcast.png" alt="The Open wheel broadcast template: a 20-car timing tower down the left, a fastest-lap banner, the name strip for the car on camera and a battle box along the bottom">
+
+A whole TV-style broadcast in one OBS source, in early testing: a timing tower, a name strip for
+the car on camera, a battle box and race news, laid out inside the safe area at the edges of the
+picture. It has its own page and its own switch, apart from the Pit Wall and the OBS widgets.
+- **Six templates** from TV and league broadcasts: Open wheel, Endurance, Oval, Bottom bar,
+  League and Minimal.
+- **1080p, 1440p or 4K.** The same layout at every size, drawn sharp for it.
+- **Make it yours:** drag pieces on a preview of the frame, size them, pick the corner each one
+  holds as it grows, and add any other widget, like the track map or the flags.
+- **It follows the camera.** Switch cars while spectating or in a replay and the whole broadcast
+  switches with it.
+- **Its own window**, with your game behind it, for a second screen, a commentator or a capture
+  card. Black, dark or green screen behind it instead, if you'd rather.
 
 ### Lap Map
 
@@ -136,6 +153,8 @@ The cars around you with the real gap to each. Lapped cars in amber, cars lappin
   licence, last and best lap, places gained, tyres, pit stops, car maker, country flag.
 - PIT and OUT badges, and a countdown for your own tow.
 - Friends and teammates tinted; header and footer bars for SoF, laps left, incidents and more.
+- Risky drivers in red, with how many times they've gone off or their safety rating, so you know
+  who to give room.
 
 ### Standings
 <img src="docs/images/widgets/standings.png" width="620" alt="Standings widget with GT3 and GT4 classes">
@@ -161,7 +180,8 @@ save to make it one more lap, and which lap to pit on and how much to add.
 ### Track map
 <img src="docs/images/options-trackmap.png" width="720" alt="Track map in Circuit, Minimap and Lap bar modes">
 
-The whole circuit, a minimap that follows you, or a lap bar. Corner numbers and the pit lane.
+The whole circuit, a minimap that follows you, or a lap bar. Corner numbers and the pit lane,
+with corner names beside the numbers at 25 road courses.
 About 400 layouts are built in, so the map is there from the first second; record a few laps
 (Alt+L in the car) and Clean Air builds an exact map from your own telemetry.
 
@@ -177,6 +197,10 @@ About 400 layouts are built in, so the map is there from the first second; recor
 
 | | |
 |---|---|
+| <img src="docs/images/widgets/bc-tower.png" width="160" alt="Timing Tower"> | **Timing Tower** *(early testing)*: the running order the way TV shows it, with three-letter names, class colours and the car on camera lit up. Gaps to the car ahead or the leader. |
+| <img src="docs/images/widgets/bc-oncamera.png" width="380" alt="On Camera"> | **On Camera** *(early testing)*: a name strip for the car on camera, with position, number, flag, iRating, licence, gaps and last lap. |
+| <img src="docs/images/widgets/bc-battle.png" width="260" alt="Battle Box"> | **Battle Box** *(early testing)*: appears when two cars are close and shows the fight and the gap. |
+| <img src="docs/images/widgets/bc-feed.png" width="380" alt="Race Ticker"> | **Race Ticker** *(early testing)*: race news as it happens: fastest laps and pit stops, each held on screen for a few seconds. |
 | <img src="docs/images/widgets/radar.png" width="380" alt="Radar"> | **Radar** *(early testing)*: the cars around you from above, the ones alongside marked. The Spotter also gets blind-spot bars that fill as a car comes alongside. In iRacing and Le Mans Ultimate. |
 | <img src="docs/images/widgets/closing.png" width="380" alt="Faster classes"> | **Faster classes** *(early testing)*: in multiclass races, the faster cars catching you, the seconds until they reach you and the corner where they will. In iRacing and Le Mans Ultimate. |
 | <img src="docs/images/widgets/ticker.png" width="380" alt="Standings strip"> | **Standings strip** *(early testing)*: the standings in one line across your screen, around you or the whole field, for streams and ultrawide screens. |
@@ -269,6 +293,8 @@ the way Task Manager shows it.
 
 ## What's new
 
+**0.32: broadcast** *(early testing)*. The Broadcast page: a whole TV-style broadcast in one OBS source, with six templates, 4K output and its own window. Four broadcast widgets, risky drivers on the Relative, weather calls on the radio and corner names on the Track map. [See it](#broadcast)
+
 **0.30: awareness** *(early testing)*. The Radar, blind-spot bars on the Spotter, Faster classes and the Standings strip, plus an LED flag panel look, a fuel-saving line on Fuel and wind on the Track map.
 
 **0.29: Career** *(early testing)*. Every session you drive is saved on your PC: your licences,
@@ -290,7 +316,8 @@ Every release, and what changed in each, is on the
 **Does it work in VR?** No. The widgets, Pit Wall and Live Feed are for your monitors.
 
 **Can I stream it in OBS?** Yes. Add any widget as a Browser Source from the OBS page in Clean
-Air: see [Widgets in OBS](#widgets-in-obs). For the whole Pit Wall, use a Display Capture: Game
+Air: see [Widgets in OBS](#widgets-in-obs). For a whole broadcast laid out for you, turn on the
+[Broadcast](#broadcast) page. For the whole Pit Wall, use a Display Capture: Game
 Capture leaves Clean Air out, and a Window Capture of the Pit Wall comes out black.
 
 **The Live Feed looks washed out or too dark.** Check your TV's HDMI range: set the TV and the
