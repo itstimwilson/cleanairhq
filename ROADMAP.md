@@ -8,7 +8,7 @@ support buys the time to build it sooner.
 
 ## Next
 
-- **Track guides on the radio.** The crew chief calling each corner by name on your first laps of
+- **Track guides on the radio.** Your race engineer calling each corner by name on your first laps of
   practice and qualifying, with a tip for each, and corner names at more tracks: Spa, the
   Nürburgring, Le Mans, Bathurst, Road Atlanta and more.
 - **The whole Pit Wall in OBS.** Single widgets are in OBS from 0.25. Next, the whole Pit Wall
@@ -19,13 +19,13 @@ support buys the time to build it sooner.
 ## Later
 
 - **A driving coach.** Your braking and turn-in points from your best lap on the track map, and the
-  crew chief telling you where the time is: "Brake a bit later into five, that's two tenths."
+  race engineer telling you where the time is: "Brake a bit later into five, that's two tenths."
   After each session, the three corners worth working on.
 - **Pit stop predictor.** Where you'd rejoin if you boxed this lap, on the Relative and the Pit Wall:
   "P seven, behind Miller, in traffic." A call when the car ahead pits to undercut you.
 - **Race debrief.** After every race: a lap chart, your pace in each stint against the cars around
   you, your incidents and battles, saved as an image to share.
-- **Ask the crew chief.** Hold a button and ask "Gap behind?" or "How's fuel?", and he answers.
+- **Ask your race engineer.** Hold a button and ask "Gap behind?" or "How's fuel?", and get the answer.
 - **More sims.** Le Mans Ultimate, Assetto Corsa EVO and Assetto Corsa Rally out of early
   testing, then more games.
 - **Endurance tools.** A stint and fuel planner, and driver swaps.

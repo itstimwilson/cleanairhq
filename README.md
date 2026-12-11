@@ -1,10 +1,10 @@
 <p align="center">
-  <img src="docs/images/banner.png" alt="Clean Air: every sim racing overlay you need, in one free app. Widgets, Pit Wall, Windows">
+  <img src="docs/images/banner.png" alt="Clean Air. Race in clean air. Everything you race with, in one free app. 36 widgets, race engineer, Pit Wall">
 </p>
 
 <h1 align="center">Clean Air</h1>
 
-<p align="center"><b>Every sim racing overlay you need, in one free app.</b></p>
+<p align="center"><b>Everything you race with, in one free app.</b></p>
 
 <p align="center">
   <a href="https://github.com/itstimwilson/cleanairhq/releases/latest"><img src="https://img.shields.io/github/v/release/itstimwilson/cleanairhq?label=download&style=for-the-badge&color=3b9eff" alt="Download the latest release"></a>
@@ -27,7 +27,11 @@ subscription, and running several overlays cost frames. So it's one app, and all
 It's a one-person project: I build it on my own, and it grows with what I want in my own rig and
 the best ideas from the people who race with it.
 
-- **36 widgets, nothing locked.** No paid tier, no account, no ads.
+- **36 widgets, nothing locked.** 25 widgets, plus 11 new ones in early testing. No paid tier, no account, no ads.
+- **Four sims.** iRacing has everything. Le Mans Ultimate, Assetto Corsa EVO and Assetto Corsa
+  Rally are in early testing.
+- **More than overlays.** A Pit Wall for a second screen, every widget in OBS, a TV-style
+  broadcast, and a race engineer and spotter on the radio.
 - **Light.** A native Windows app, under 1% of your CPU with every widget on.
 - **Read-only.** It reads your sim's telemetry and never writes to the game, your files or your hardware.
 
@@ -37,8 +41,9 @@ the best ideas from the people who race with it.
 
 Clean Air is in beta until 1.0. It updates itself, so fixes land as soon as they're out.
 
-1. **[Download the latest release](https://github.com/itstimwilson/cleanairhq/releases/latest)**: `CleanAir-x.y.z.exe`, or the `.zip`.
-2. Run it. If Windows shows *"Windows protected your PC"*, click **More info → Run anyway**.
+1. **[Download the latest release](https://github.com/itstimwilson/cleanairhq/releases/latest)**:
+   `CleanAir-x.y.z.exe`. The `.zip` holds the same exe with the readme and licence notices.
+2. Double-click the exe. If Windows shows *"Windows protected your PC"*, click **More info → Run anyway**.
    Releases aren't code-signed yet. To check your download is the real one, run
    `Get-FileHash .\CleanAir-x.y.z.exe` in PowerShell and compare it with the `sha256` in
    [latest.json](https://github.com/itstimwilson/cleanairhq/releases/latest/download/latest.json).
@@ -59,21 +64,82 @@ features get picked, and where you talk to me directly.
 
 ---
 
-## Career
+## The widgets
 
-<img src="docs/images/career.png" width="720" alt="The Career page: races, wins and average finish, licence cards with iRating and Safety Rating, and an iRating chart over four months">
+Start with these. Every widget can be moved, resized, scaled from 65% to 200%, and given its own
+opacity and show/hide rules.
 
-**In early testing.** Every session you drive is saved on your PC, and the Career page shows
-what it adds up to. In iRacing: your licences, iRating and Safety Rating over time, an estimate
-of each race's iRating change until iRacing's own number comes in, and SoF. In every sim: your
-results, best laps, the days you drove and every race with its field, your laps and what
-happened lap by lap. Races group by series and week in iRacing, and by track and car elsewhere.
-Past iRacing races can be read from its telemetry files. Nothing leaves your PC, and you can
-turn recording off on the General page.
+### Relative
+<img src="docs/images/widgets/relative.png" width="420" alt="Relative widget">
+
+The cars around you with the real gap to each. Lapped cars in amber, cars lapping you in blue.
+Pick your columns from iRating and licence to tyres and country flags, see who's in the pits,
+and spot risky drivers in red, with how many times they've gone off, so you know who to give room.
+
+### Standings
+<img src="docs/images/widgets/standings.png" width="620" alt="Standings widget with GT3 and GT4 classes">
+
+The whole field, class by class, with your class first. Pin the top 1 to 10, keep yourself in
+view, and still see each other class's leaders.
+
+### Spotter
+<img src="docs/images/options-spotter.png" width="720" alt="Five spotter indicator styles: pill, bar, chevrons, bracket and glow">
+
+Lights up on the side where a car is alongside, from the same signal as the game's own spotter.
+Amber for one car, red for two-wide, in five styles.
+
+### Fuel
+<img src="docs/images/widgets/fuel.png" width="460" alt="Fuel widget with lap history, make-it-last targets and stint plan">
+
+Plans your stint: use per lap from green laps, what you need to finish, what to save to make it
+one more lap, and which lap to pit on and how much to add.
+
+### Track map
+<img src="docs/images/options-trackmap.png" width="720" alt="Track map in Circuit, Minimap and Lap bar modes">
+
+The whole circuit, a minimap that follows you, or a lap bar, with the pit lane and corner numbers
+and names. About 420 layouts are built in, so the map is there from the first second.
+
+### Delta, inputs and shift lights
+
+| | |
+|---|---|
+| <img src="docs/images/widgets/delta.png" width="380" alt="Delta"> | **Delta**: live delta to your best, optimal or session-best lap, with sectors and gaps ahead and behind. |
+| <img src="docs/images/widgets/inputs.png" width="380" alt="Inputs"> | **Inputs**: pedal trace, gear, speed, an FFB meter to catch clipping, and steering. |
+| <img src="docs/images/options-shiftlights.png" width="380" alt="Shift lights"> | **Shift lights**: the car's own shift points or yours, in the shape and colours you like. |
+
+### All 36
+
+**25 widgets:** Relative, Standings, Spotter, Traffic, Delta, Lap timing, Lap log, Splits,
+Inputs, Shift lights, Fuel, Track map, Tyres, Pit helper, Session, Flags, Weather, Dash, G-force,
+Suspension, Car attitude, Wheelspin, Brake temps, Damage and Stage profile.
+
+**11 in early testing**, new and still being tried out in real races: Radar, Faster classes,
+Standings strip, Delta trace, Lap time spread, Race events, Lap Map, Timing Tower, On Camera,
+Battle Box and Race Ticker.
+
+**[Every widget, with pictures and the sims each one works in →](docs/widgets.md)**
 
 ---
 
-## Pit Wall, Live Feed, OBS, Broadcast and the Lap Map
+## Beyond overlays
+
+### Race engineer and spotter on the radio
+
+**In early testing.** Clean Air talks to you while you drive, in all four sims. Every recording is
+built into the app, so it works offline. Turn it on on the **Voice** page, pick your headset and
+press Test.
+- **Spotter:** car left, car right, three wide, clear, still there.
+- **Flags and the race:** every flag, laps and minutes to go, positions gained and lost, your
+  finishing place.
+- **Your laps:** lap times against your best, a new personal best, and the corner where you lost
+  or found time.
+- **The cars around you, by name:** about 6,000 surnames and 2,000 first names, anyone else by car
+  number. Battles, gaps, who pitted, risky drivers close by.
+- **Fuel, pits and weather:** box this lap, laps of fuel left, pit limiter, where you rejoin, rain
+  and a drying track.
+- **How much it says is up to you:** Quiet, Normal or Talkative, each kind of call on or off, a
+  headset sound and a radio click.
 
 ### Pit Wall
 
@@ -102,7 +168,8 @@ Switch on **OBS** in Clean Air and every widget gets its own address on your PC.
 own settings, size and theme, and its background stays transparent. It's drawn only while OBS
 shows it and only when what it shows changes, up to 60 frames a second, and **2× sharpness**
 keeps text crisp on a 1440p or 4K stream. A widget doesn't have to be on your screen to be on
-stream.
+stream. The whole Pit Wall has its own address too, listed first on the OBS page, with its
+background and every tile as you laid them out.
 
 ### Broadcast
 
@@ -129,112 +196,25 @@ A Pit Wall widget, in early testing: the lap you're driving, drawn where you dro
 throttle, red on brake, amber with both, blue where ABS worked and violet where the car slid.
 Zoomed out it shows the whole track. Close up it turns with the car, and at each corner shows
 where you braked and how fast you were going, your slowest point with speed and gear, and where
-you got back on the throttle. In iRacing, Le Mans Ultimate and Assetto Corsa EVO.
+you got back on the throttle. In iRacing.
 
 ---
 
-## The widgets
+## Career
 
-All 32: **Relative**, **Standings**, **Standings strip**, **Spotter**, **Radar**, **Fuel**, **Track map**, **Delta**,
-**Delta trace**, **Inputs**, **Shift lights**, **Lap timing**, **Lap log**, **Lap time spread**,
-**Tyres**, **Pit helper**, **Traffic**, **Faster classes**, **Session**, **Flags**, **Race events**, **Weather**, **Dash**,
-**G-force**, **Splits**, **Stage profile**, **Suspension**, **Car attitude**, **Wheelspin**,
-**Brake temps**, **Damage** and the **Lap Map**. Widgets marked *early testing* are new and still
-being tried out in real races.
+<img src="docs/images/career.png" width="720" alt="The Career page: races, wins and average finish, licence cards with iRating and Safety Rating, and an iRating chart over four months">
 
-Every widget can be moved, resized, scaled from 65% to 200%, and given its own opacity and
-show/hide rules.
+**In early testing.** Every session you drive is saved on your PC, and the Career page shows what
+it adds up to.
+- **In iRacing:** your licences, iRating and Safety Rating over time, an estimate of each race's
+  iRating change until iRacing's own number comes in, and SoF.
+- **In every sim:** your results, best laps, the days you drove, and every race with its field,
+  your laps and what happened lap by lap.
 
-### Relative
-<img src="docs/images/widgets/relative.png" width="420" alt="Relative widget">
-
-The cars around you with the real gap to each. Lapped cars in amber, cars lapping you in blue.
-- Pick your columns and drag them into order: position, number, driver, gap, iRating,
-  licence, last and best lap, places gained, tyres, pit stops, car maker, country flag.
-- PIT and OUT badges, and a countdown for your own tow.
-- Friends and teammates tinted; header and footer bars for SoF, laps left, incidents and more.
-- Risky drivers in red, with how many times they've gone off or their safety rating, so you know
-  who to give room.
-
-### Standings
-<img src="docs/images/widgets/standings.png" width="620" alt="Standings widget with GT3 and GT4 classes">
-
-The whole field, class by class, with your class first.
-- Pin the top 1 to 10, keep yourself in view, and still see each other class's leaders.
-- Official order or live order, and different columns for race, qualifying and practice.
-- On the grid, before the green flag, the whole field shows in starting order.
-- When it gets narrow, the least important columns drop out first.
-
-### Spotter
-<img src="docs/images/options-spotter.png" width="720" alt="Five spotter indicator styles: pill, bar, chevrons, bracket and glow">
-
-Lights up on the side where a car is alongside, from the same signal as the game's own spotter.
-Amber for one car, red for two-wide. Five styles, with the size, position, colours and fade up to you.
-
-### Fuel
-<img src="docs/images/widgets/fuel.png" width="460" alt="Fuel widget with lap history, make-it-last targets and stint plan">
-
-Plans your stint: use per lap from green laps, what you need to finish, what to
-save to make it one more lap, and which lap to pit on and how much to add.
-
-### Track map
-<img src="docs/images/options-trackmap.png" width="720" alt="Track map in Circuit, Minimap and Lap bar modes">
-
-The whole circuit, a minimap that follows you, or a lap bar. Corner numbers and the pit lane,
-with corner names beside the numbers at 25 road courses.
-About 400 layouts are built in, so the map is there from the first second; record a few laps
-(Alt+L in the car) and Clean Air builds an exact map from your own telemetry.
-
-### Delta, inputs and shift lights
-
-| | |
-|---|---|
-| <img src="docs/images/widgets/delta.png" width="380" alt="Delta"> | **Delta**: live delta to your best, optimal or session-best lap, with sectors and gaps ahead and behind. |
-| <img src="docs/images/widgets/inputs.png" width="380" alt="Inputs"> | **Inputs**: pedal trace, gear, speed, an FFB meter to catch clipping, and steering. |
-| <img src="docs/images/options-shiftlights.png" width="380" alt="Shift lights"> | **Shift lights**: the car's own shift points or yours, in the shape and colours you like. |
-
-### New, in early testing
-
-| | |
-|---|---|
-| <img src="docs/images/widgets/bc-tower.png" width="160" alt="Timing Tower"> | **Timing Tower** *(early testing)*: the running order the way TV shows it, with three-letter names, class colours and the car on camera lit up. Gaps to the car ahead or the leader. |
-| <img src="docs/images/widgets/bc-oncamera.png" width="380" alt="On Camera"> | **On Camera** *(early testing)*: a name strip for the car on camera, with position, number, flag, iRating, licence, gaps and last lap. |
-| <img src="docs/images/widgets/bc-battle.png" width="260" alt="Battle Box"> | **Battle Box** *(early testing)*: appears when two cars are close and shows the fight and the gap. |
-| <img src="docs/images/widgets/bc-feed.png" width="380" alt="Race Ticker"> | **Race Ticker** *(early testing)*: race news as it happens: fastest laps and pit stops, each held on screen for a few seconds. |
-| <img src="docs/images/widgets/radar.png" width="380" alt="Radar"> | **Radar** *(early testing)*: the cars around you from above, the ones alongside marked. The Spotter also gets blind-spot bars that fill as a car comes alongside. In iRacing and Le Mans Ultimate. |
-| <img src="docs/images/widgets/closing.png" width="380" alt="Faster classes"> | **Faster classes** *(early testing)*: in multiclass races, the faster cars catching you, the seconds until they reach you and the corner where they will. In iRacing and Le Mans Ultimate. |
-| <img src="docs/images/widgets/ticker.png" width="380" alt="Standings strip"> | **Standings strip** *(early testing)*: the standings in one line across your screen, around you or the whole field, for streams and ultrawide screens. |
-| <img src="docs/images/widgets/deltatrace.png" width="380" alt="Delta trace"> | **Delta trace** *(early testing)*: your live delta across the lap, green where you're ahead and red where you're behind, with your last lap behind it and the corners numbered. |
-| <img src="docs/images/widgets/spread.png" width="380" alt="Lap time spread"> | **Lap time spread** *(early testing)*: your class laid out by lap time, with you, your friends and the fastest marked, and your gap to P1 pace. In iRacing and Le Mans Ultimate. |
-| <img src="docs/images/widgets/events.png" width="380" alt="Race events"> | **Race events** *(early testing)*: off-tracks, pit stops, passes and incidents as they happen, for you, your rivals or everyone. In iRacing, Le Mans Ultimate and AC EVO. |
-
-### Everything else
-
-| | |
-|---|---|
-| <img src="docs/images/widgets/laptiming.png" width="320" alt="Lap timing"> | **Lap timing** and **lap log**: current, last and best laps, sector splits, every lap of the session. |
-| <img src="docs/images/widgets/tires.png" width="320" alt="Tyres"> | **Tyres**: temperatures, pressures and wear per corner. |
-| <img src="docs/images/widgets/pit.png" width="320" alt="Pit helper"> | **Pit helper**: the speed limit and your pit service as you come in. |
-| <img src="docs/images/widgets/traffic.png" width="320" alt="Traffic"> | **Traffic**: a faster class closing from behind, or a slower one you're about to catch. |
-| <img src="docs/images/widgets/session.png" width="320" alt="Session"> | **Session**: time left, your place, incidents and SoF in one strip. |
-| | **Flags**: the flag that's out right now, big and clear. |
-| | **Weather**: air and track temperature, rain and wind. |
-| | **Dash**: a compact dash of the numbers you pick. |
-| | **G-force**: cornering and braking force, with a short trail. |
-| | **Splits**: split times against your best, sector by sector, or evenly along a rally stage. |
-
-### Chassis and stages
-
-| | |
-|---|---|
-| | **Suspension**: travel at each corner, and air time over jumps. |
-| | **Car attitude**: pitch and roll, drawn as the car from the side and from behind. |
-| | **Wheelspin**: spin and lock-ups at each wheel. |
-| | **Brake temps**: each corner's brake temperature, from cold to fading. |
-| | **Damage**: body and suspension damage, part by part. |
-| | **Stage profile**: the stage's climbs and drops, with you on it and the climb left. |
-
-Each widget's page in the app shows which sims it works in.
+**How it gets your iRating:** from the session information iRacing shares with apps while you
+drive, the same data the Relative shows. There's no login and Clean Air never touches your
+iRacing account. It also reads the telemetry files iRacing saves, so your past races fill in.
+Everything stays on your PC, and you can turn recording off on the General page.
 
 ---
 
@@ -293,16 +273,13 @@ the way Task Manager shows it.
 
 ## What's new
 
-**0.32: broadcast** *(early testing)*. The Broadcast page: a whole TV-style broadcast in one OBS source, with six templates, 4K output and its own window. Four broadcast widgets, risky drivers on the Relative, weather calls on the radio and corner names on the Track map. [See it](#broadcast)
+**0.33.1.** The Timing Tower can fill the height of its box, so the Endurance and League
+broadcast templates run the standings down the whole left side.
 
-**0.30: awareness** *(early testing)*. The Radar, blind-spot bars on the Spotter, Faster classes and the Standings strip, plus an LED flag panel look, a fuel-saving line on Fuel and wind on the Track map.
-
-**0.29: Career** *(early testing)*. Every session you drive is saved on your PC: your licences,
-iRating and Safety Rating over time, your results and best laps, and a Race events widget.
-[See it](#career)
-
-**0.28: pace** *(early testing)*. The Delta trace and Lap time spread widgets, with a key on each
-widget's page to reading it.
+**0.33: every corner, more maps.** Turn numbers the way the circuits number them at 27 road
+courses, corner names at 96 more layouts, built-in maps for 10 Assetto Corsa EVO tracks and for
+Miami, Mexico City, Portland and Thruxton, and Le Mans Ultimate's own track outline, so its map is
+complete from the start.
 
 Every release, and what changed in each, is on the
 [releases page](https://github.com/itstimwilson/cleanairhq/releases).
@@ -313,22 +290,23 @@ Every release, and what changed in each, is on the
 
 **Is it really free?** Yes, and it will stay that way.
 
+**Which sims does it work with?** iRacing, Le Mans Ultimate, Assetto Corsa EVO and Assetto
+Corsa Rally. Clean Air finds the one you're running by itself. iRacing has every widget; the
+other three are in early testing, and each widget's page says which sims it works in. The
+[roadmap](ROADMAP.md) says what's next.
+
 **Does it work in VR?** No. The widgets, Pit Wall and Live Feed are for your monitors.
 
-**Can I stream it in OBS?** Yes. Add any widget as a Browser Source from the OBS page in Clean
-Air: see [Widgets in OBS](#widgets-in-obs). For a whole broadcast laid out for you, turn on the
-[Broadcast](#broadcast) page. For the whole Pit Wall, use a Display Capture: Game
-Capture leaves Clean Air out, and a Window Capture of the Pit Wall comes out black.
+**Can I stream it in OBS?** Yes. Add any widget, or the whole Pit Wall, as a Browser Source from
+the OBS page in Clean Air: see [Widgets in OBS](#widgets-in-obs). For a whole broadcast laid out
+for you, turn on the [Broadcast](#broadcast) page.
 
 **The Live Feed looks washed out or too dark.** Check your TV's HDMI range: set the TV and the
 graphics driver both to Full, or both to Limited.
 
-**Which sims does it work with?** iRacing, Le Mans Ultimate, Assetto Corsa EVO and Assetto
-Corsa Rally. Clean Air finds the one you're running by itself. iRacing has every widget; the
-other three are in early testing, and the [roadmap](ROADMAP.md) says what's next.
-
-**Can I run it alongside SimHub or other overlays?** Yes. It only reads telemetry, so it doesn't
-get in their way.
+**Can I run it alongside SimHub or other overlays?** Yes. It only reads telemetry, so
+it doesn't get in their way. If you use Clean Air's own spotter, turn the game's spotter off so
+you don't hear two.
 
 **Will it get me in trouble with my sim?** No. It only reads the telemetry each sim shares for
 apps like this.
@@ -360,17 +338,6 @@ That helps just as much.
 
 ## License
 
-Clean Air is free to use and to share. The source code isn't public.
-
----
-
-## Credits
-
-- Track map pack: [SIMRacingApps](https://github.com/SIMRacingApps/SIMRacingAppsServer) by Jeffrey Gilliam (Apache License 2.0).
-- Country flags: [Flagpedia](https://flagpedia.net) (public domain).
-- [YamlDotNet](https://github.com/aaubry/YamlDotNet) (MIT) reads iRacing's session info.
-- Full notices are in `THIRD-PARTY-NOTICES.txt`, in every download.
-
-<sub>Clean Air is an independent project. It is not made by, endorsed by or affiliated with
-iRacing.com Motorsport Simulations, Motorsport Games, Studio 397 or Kunos Simulazioni. iRacing, Le Mans
-Ultimate and Assetto Corsa are trademarks of their owners.</sub>
+Clean Air is free to use and to share. The app's source code isn't public. The track outlines
+Clean Air builds from OpenStreetMap are published in [data/track-outlines](data/track-outlines)
+under the Open Database License.
